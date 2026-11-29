@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T20:22:27.597021+00:00",
+ "fetched_at": "2026-11-29T01:36:09.882815+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,13 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "published": "Sat, 28 Nov 2026 20:45:00 +0000",
+   "summary": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
    "published": "Sat, 28 Nov 2026 17:46:47 +0000",
@@ -278,13 +285,6 @@
    "link": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
    "published": "Tue, 24 Nov 2026 21:19:52 +0000",
    "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-   "link": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-   "published": "Tue, 24 Nov 2026 18:30:42 +0000",
-   "summary": "Anthropic\u2019s post-IPO slump could put pressure on AI startup valuations."
   },
   {
    "feed": "crunchbase_news",
