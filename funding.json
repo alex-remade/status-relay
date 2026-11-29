@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T09:27:07.665427+00:00",
+ "fetched_at": "2026-11-29T18:15:29.860489+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,13 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "published": "Sun, 29 Nov 2026 15:36:00 +0000",
+   "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
    "published": "Sat, 28 Nov 2026 20:45:00 +0000",
@@ -278,13 +285,6 @@
    "link": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
    "published": "Tue, 24 Nov 2026 21:32:38 +0000",
    "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta\u2019s AI agent."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-   "link": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-   "published": "Tue, 24 Nov 2026 21:19:52 +0000",
-   "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data."
   },
   {
    "feed": "crunchbase_news",
