@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T18:15:29.860489+00:00",
+ "fetched_at": "2026-11-30T00:30:40.105687+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,20 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "published": "Sun, 29 Nov 2026 21:54:57 +0000",
+   "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
+   "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "published": "Sun, 29 Nov 2026 21:29:31 +0000",
+   "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
    "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
    "published": "Sun, 29 Nov 2026 15:36:00 +0000",
@@ -271,20 +285,6 @@
    "link": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
    "published": "Tue, 24 Nov 2026 21:48:27 +0000",
    "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Even the best AI agents struggle with everyday life",
-   "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-   "published": "Tue, 24 Nov 2026 21:33:29 +0000",
-   "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-   "link": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-   "published": "Tue, 24 Nov 2026 21:32:38 +0000",
-   "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta\u2019s AI agent."
   },
   {
    "feed": "crunchbase_news",
