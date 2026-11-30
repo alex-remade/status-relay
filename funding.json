@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T08:57:41.325364+00:00",
+ "fetched_at": "2026-11-30T22:25:56.001793+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,83 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
+   "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "published": "Mon, 30 Nov 2026 21:17:40 +0000",
+   "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "OpenAI\u2019s latest model cracked a historical mystery. That\u2019s a warning for the future.",
+   "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "published": "Mon, 30 Nov 2026 20:09:28 +0000",
+   "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "New AI-driven chemistry discovery points the way to \u2018alien science\u2019",
+   "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "published": "Mon, 30 Nov 2026 17:00:00 +0000",
+   "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Google backtracks on controversial AI training policy",
+   "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "published": "Mon, 30 Nov 2026 16:44:41 +0000",
+   "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+   "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "published": "Mon, 30 Nov 2026 16:15:45 +0000",
+   "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "published": "Mon, 30 Nov 2026 15:59:45 +0000",
+   "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Taiwan\u2019s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+   "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+   "published": "Mon, 30 Nov 2026 15:45:19 +0000",
+   "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+   "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+   "published": "Mon, 30 Nov 2026 15:05:53 +0000",
+   "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "This startup uses AI to predict building and bridge collapses from space",
+   "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+   "published": "Mon, 30 Nov 2026 14:23:06 +0000",
+   "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+   "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+   "published": "Mon, 30 Nov 2026 14:11:43 +0000",
+   "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+   "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "published": "Mon, 30 Nov 2026 13:47:50 +0000",
+   "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
    "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
    "published": "Sun, 29 Nov 2026 21:54:57 +0000",
@@ -193,7 +270,7 @@
    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
    "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
    "published": "Thu, 26 Nov 2026 20:03:54 +0000",
-   "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
+   "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens its push to keep AI chips out of China."
   },
   {
    "feed": "techcrunch_ai",
@@ -210,81 +287,11 @@
    "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-   "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-   "published": "Wed, 25 Nov 2026 20:03:27 +0000",
-   "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Jensen Huang broke Nvidia\u2019s code of conduct, and his employees may not forget it",
-   "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-   "published": "Wed, 25 Nov 2026 19:54:57 +0000",
-   "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Anthropic\u2019s Dario Amodei calls accusations of surrendering human control to AI \u2018absurd\u2019",
-   "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-   "published": "Wed, 25 Nov 2026 19:44:24 +0000",
-   "summary": "Anthropic CEO Dario Amodei pushes back against rivals\u2019 accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-   "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-   "published": "Wed, 25 Nov 2026 18:11:46 +0000",
-   "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Character.AI\u2019s plan to auction off users\u2019 private chats challenged by state AGs",
-   "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-   "published": "Wed, 25 Nov 2026 17:35:58 +0000",
-   "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-   "link": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-   "published": "Wed, 25 Nov 2026 15:41:43 +0000",
-   "summary": "\u2060Nvidia has made clear\u2060 it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run, and that&#8217;s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck. \u2060Anita Verma-Lallian\u2060 has been selling exactly that. [&#8230;]"
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-   "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-   "published": "Wed, 25 Nov 2026 14:10:18 +0000",
-   "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-   "link": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-   "published": "Wed, 25 Nov 2026 13:00:00 +0000",
-   "summary": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Yale\u2019s Sonnenfeld: Nvidia is a \u2018detriment\u2019 to US industrial might \u2014 not a champion",
-   "link": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-   "published": "Wed, 25 Nov 2026 00:12:02 +0000",
-   "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House\u2013backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the question of whether the country is celebrating a company that has helped put advanced chips in its adversaries' hands."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-   "link": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-   "published": "Tue, 24 Nov 2026 22:27:52 +0000",
-   "summary": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "In all-hands meeting, Jensen Huang thanks White House and says he\u2019s in therapy",
-   "link": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-   "published": "Tue, 24 Nov 2026 21:48:27 +0000",
-   "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company."
+   "feed": "crunchbase_news",
+   "title": "A Venture Investor On What It Takes For AI To Earn More Enterprise Spending",
+   "link": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/",
+   "published": "Mon, 30 Nov 2026 12:00:05 +0000",
+   "summary": "When venture firm Madrona asked 150 senior executives about their companies\u2019 AI budgets, 74% said they expected to spend more over the next year. Yet 83% said their companies had put fewer than half of their AI pilots into everyday use over the previous year. Those findings, from Madrona\u2019s report \u201cHarnessing Enterprise Value \u2013 The [&#8230;]"
   },
   {
    "feed": "crunchbase_news",
@@ -348,13 +355,6 @@
    "link": "https://news.crunchbase.com/startups/blue-economy-technology-defense-energy-onetti-mind-the-bridge/",
    "published": "Thu, 19 Nov 2026 12:00:45 +0000",
    "summary": "The $2.6 trillion blue economy is creating startup opportunities in maritime automation, clean energy and logistics, with blue tech funding nearing $10 billion through Q3 2026, driven largely by major defense deals. Alberto Onetti, chairman of Mind the Bridge, writes that ports are emerging as hubs for testing and scaling these technologies, but realizing their potential requires coordination among port authorities, startups, investors and policymakers."
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "What\u2019s Next For Recruiting, Job Hunting And HR? More AI, Of Course",
-   "link": "https://news.crunchbase.com/venture/data-recruiting-job-hunting-hr-ai-startups-mercor/",
-   "published": "Thu, 19 Nov 2026 12:00:23 +0000",
-   "summary": "So far this year, venture backers have poured close to $4 billion into an assortment of global companies focused on recruiting, finding jobs and streamlining processes associated with HR and payroll management, Crunchbase data shows. Not surprisingly, the vast majority are also incorporating a heavy dose of AI."
   }
  ]
 }
