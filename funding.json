@@ -1,11 +1,25 @@
 {
- "fetched_at": "2026-11-30T22:25:56.001793+00:00",
+ "fetched_at": "2026-12-01T11:10:37.067308+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
   "crunchbase_news"
  ],
  "items": [
+  {
+   "feed": "techcrunch_venture",
+   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+   "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "published": "Tue, 01 Dec 2026 08:00:00 +0000",
+   "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
+  },
+  {
+   "feed": "techcrunch_venture",
+   "title": "Africa\u2019s Loftyinc Capital closes $60M fund to back early-stage startups",
+   "link": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+   "published": "Tue, 01 Dec 2026 06:00:00 +0000",
+   "summary": "Loftyinc Capital announced Tuesday the close of a $60 million fund called \u201cAlpha.\u201d"
+  },
   {
    "feed": "techcrunch_venture",
    "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
@@ -133,18 +147,18 @@
    "summary": "Cybersecurity-focused Ballistic Ventures is seeking to raise $360 million for a new flagship fund and another $130 million for a separate investment vehicle."
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "The TechCrunch Founder Summit agenda is only half the reason to be in Boston on November 4",
-   "link": "https://techcrunch.com/2026/11/03/the-techcrunch-founder-summit-agenda-is-only-half-the-reason-to-be-in-boston-on-nov-4/",
-   "published": "Tue, 03 Nov 2026 14:30:00 +0000",
-   "summary": "On November 4, TechCrunch Founder Summit 2026 brings founders and VCs to Boston's SoWa Power Station for practical insights and connections. Register before prices increase at the door."
+   "feed": "techcrunch_ai",
+   "title": "India leads Soket\u2019s $27M round after VCs balked at its AI model ambitions",
+   "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "published": "Tue, 01 Dec 2026 08:30:00 +0000",
+   "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "Tomorrow: TechCrunch Founder Summit takes over Boston and when pass rates increase",
-   "link": "https://techcrunch.com/2026/11/03/tomorrow-techcrunch-founder-summit-takes-over-boston-and-when-pass-rates-increase/",
-   "published": "Tue, 03 Nov 2026 14:00:00 +0000",
-   "summary": "Secure your TechCrunch Founder Summit pass savings before prices increase tomorrow at 9 a.m. ET. Save up to $100 on your pass, and get a second for free."
+   "feed": "techcrunch_ai",
+   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+   "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "published": "Tue, 01 Dec 2026 08:00:00 +0000",
+   "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
   },
   {
    "feed": "techcrunch_ai",
@@ -271,20 +285,6 @@
    "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
    "published": "Thu, 26 Nov 2026 20:03:54 +0000",
    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens its push to keep AI chips out of China."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Grand Theft Auto VI proves why efficiency isn\u2019t a virtue",
-   "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-   "published": "Thu, 26 Nov 2026 16:00:00 +0000",
-   "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "S&P considers Nvidia credit downgrade over governance and \u2018key man\u2019 risks",
-   "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-   "published": "Wed, 25 Nov 2026 22:44:32 +0000",
-   "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
   },
   {
    "feed": "crunchbase_news",
