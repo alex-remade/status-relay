@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T11:10:37.067308+00:00",
+ "fetched_at": "2026-12-02T09:10:00.961860+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -8,17 +8,31 @@
  "items": [
   {
    "feed": "techcrunch_venture",
-   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+   "title": "Europe\u2019s Planet A looks beyond climate tech with new $215M fund",
+   "link": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+   "published": "Wed, 02 Dec 2026 07:00:00 +0000",
+   "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet."
+  },
+  {
+   "feed": "techcrunch_venture",
+   "title": "Khosla Ventures files to raise more than $6B across three new funds",
+   "link": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+   "published": "Tue, 01 Dec 2026 14:20:50 +0000",
+   "summary": "Khosla Ventures is raising three new venture funds, according to SEC filings."
+  },
+  {
+   "feed": "techcrunch_venture",
+   "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
    "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
    "published": "Tue, 01 Dec 2026 08:00:00 +0000",
    "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
   },
   {
    "feed": "techcrunch_venture",
-   "title": "Africa\u2019s Loftyinc Capital closes $60M fund to back early-stage startups",
+   "title": "Africa\u2019s LoftyInc Capital closes $60M fund to back early-stage startups",
    "link": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
    "published": "Tue, 01 Dec 2026 06:00:00 +0000",
-   "summary": "Loftyinc Capital announced Tuesday the close of a $60 million fund called \u201cAlpha.\u201d"
+   "summary": "Since its founding in 2017, LofyInc Capital has backed more than 150 companies across 15 African markets, including Kenya, Nigeria, and South Africa."
   },
   {
    "feed": "techcrunch_venture",
@@ -133,18 +147,95 @@
    "summary": "Sequoia is consolidating into a smaller, Bay Area\u2013centered firm, shutting down the programs and offices it built during a 20-year expansion while announcing roughly $10 billion in new funds."
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "TechCrunch Founder Summit 2026: Doors open at 9 a.m. ET in Boston",
-   "link": "https://techcrunch.com/2026/11/04/techcrunch-founder-summit-2026-todays-the-day/",
-   "published": "Wed, 04 Nov 2026 13:00:00 +0000",
-   "summary": "Today is the day to join TechCrunch Founder Summit 2026 in Boston's SoWa Power Station. Register now to join this founder-focused conference today."
+   "feed": "techcrunch_ai",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "published": "Tue, 01 Dec 2026 23:45:58 +0000",
+   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "Ted Schlein\u2019s Ballistic Ventures seeks $490M for new funds amid AI-driven cybersecurity boom",
-   "link": "https://techcrunch.com/2026/11/03/ted-schleins-ballistic-ventures-seeks-490m-for-new-funds-amid-ai-driven-cybersecurity-boom/",
-   "published": "Tue, 03 Nov 2026 21:43:08 +0000",
-   "summary": "Cybersecurity-focused Ballistic Ventures is seeking to raise $360 million for a new flagship fund and another $130 million for a separate investment vehicle."
+   "feed": "techcrunch_ai",
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "published": "Tue, 01 Dec 2026 23:25:16 +0000",
+   "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "published": "Tue, 01 Dec 2026 21:31:12 +0000",
+   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "published": "Tue, 01 Dec 2026 21:21:29 +0000",
+   "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "There\u2019s a lot of open-source robotics data all of a sudden",
+   "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+   "published": "Tue, 01 Dec 2026 20:50:04 +0000",
+   "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "published": "Tue, 01 Dec 2026 20:16:23 +0000",
+   "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Meta\u2019s Muse Charm is officially on sale",
+   "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+   "published": "Tue, 01 Dec 2026 20:11:18 +0000",
+   "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "published": "Tue, 01 Dec 2026 18:59:25 +0000",
+   "summary": "New independent safety evaluations find OpenAI and Anthropic\u2019s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise \u2018exhaust\u2019",
+   "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "published": "Tue, 01 Dec 2026 17:45:00 +0000",
+   "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "US judge admonishes lawyer who \u2018almost entirely depended\u2019 on real-time AI use in court",
+   "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+   "published": "Tue, 01 Dec 2026 17:15:52 +0000",
+   "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Google expands its tools for publishers as search traffic dries up",
+   "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+   "published": "Tue, 01 Dec 2026 16:01:24 +0000",
+   "summary": "Google is expanding its \u2018Favorites\u2019 feature and publisher profiles, while introducing more detailed analytics for AI Search traffic."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Huang defends China chip strategy, denies national security violations",
+   "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+   "published": "Tue, 01 Dec 2026 15:10:22 +0000",
+   "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+   "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+   "published": "Tue, 01 Dec 2026 14:00:00 +0000",
+   "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S."
   },
   {
    "feed": "techcrunch_ai",
@@ -155,7 +246,7 @@
   },
   {
    "feed": "techcrunch_ai",
-   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+   "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
    "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
    "published": "Tue, 01 Dec 2026 08:00:00 +0000",
    "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
@@ -196,95 +287,11 @@
    "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-   "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-   "published": "Mon, 30 Nov 2026 15:59:45 +0000",
-   "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Taiwan\u2019s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-   "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-   "published": "Mon, 30 Nov 2026 15:45:19 +0000",
-   "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-   "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-   "published": "Mon, 30 Nov 2026 15:05:53 +0000",
-   "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "This startup uses AI to predict building and bridge collapses from space",
-   "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-   "published": "Mon, 30 Nov 2026 14:23:06 +0000",
-   "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-   "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-   "published": "Mon, 30 Nov 2026 14:11:43 +0000",
-   "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-   "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-   "published": "Mon, 30 Nov 2026 13:47:50 +0000",
-   "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-   "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-   "published": "Sun, 29 Nov 2026 21:54:57 +0000",
-   "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
-   "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-   "published": "Sun, 29 Nov 2026 21:29:31 +0000",
-   "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-   "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-   "published": "Sun, 29 Nov 2026 15:36:00 +0000",
-   "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
-   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-   "published": "Sat, 28 Nov 2026 20:45:00 +0000",
-   "summary": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
-   "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-   "published": "Sat, 28 Nov 2026 17:46:47 +0000",
-   "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
-   "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-   "published": "Sat, 28 Nov 2026 14:00:00 +0000",
-   "summary": "Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "published": "Thu, 26 Nov 2026 20:03:54 +0000",
-   "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens its push to keep AI chips out of China."
+   "feed": "crunchbase_news",
+   "title": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO",
+   "link": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/",
+   "published": "Tue, 01 Dec 2026 12:00:43 +0000",
+   "summary": "Anthropic beat OpenAI to the public markets in 2026. Could 2027 be the ChatGPT maker\u2019s turn on Wall Street? OpenAI has already submitted a confidential draft registration statement for an initial public offering, and its president, Greg Brockman, said in November that he expects the company to be ready to go public next year. Some [&#8230;]"
   },
   {
    "feed": "crunchbase_news",
@@ -348,13 +355,6 @@
    "link": "https://news.crunchbase.com/venture/telecom-bust-ai-startup-debt-boom-spreng-runway-growth/",
    "published": "Fri, 20 Nov 2026 12:00:01 +0000",
    "summary": "The AI buildout\u2019s growing reliance on debt echoes the telecom bubble, raising the risk that infrastructure spending will outpace the revenue needed to meet fixed repayment obligations. According to guest author David Spreng of Runway Growth Capital, even if AI fulfills its technological promise, borrowers\u2019 survival will depend on realistic demand forecasts and debt tied to dependable cash flows, with missed timelines potentially forcing restructurings and bankruptcies."
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "The Blue Economy: The World\u2019s Quietest Economic Engine And Its Smartest Cities",
-   "link": "https://news.crunchbase.com/startups/blue-economy-technology-defense-energy-onetti-mind-the-bridge/",
-   "published": "Thu, 19 Nov 2026 12:00:45 +0000",
-   "summary": "The $2.6 trillion blue economy is creating startup opportunities in maritime automation, clean energy and logistics, with blue tech funding nearing $10 billion through Q3 2026, driven largely by major defense deals. Alberto Onetti, chairman of Mind the Bridge, writes that ports are emerging as hubs for testing and scaling these technologies, but realizing their potential requires coordination among port authorities, startups, investors and policymakers."
   }
  ]
 }
