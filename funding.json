@@ -1,11 +1,18 @@
 {
- "fetched_at": "2026-12-03T11:46:23.513981+00:00",
+ "fetched_at": "2026-12-04T07:25:58.923194+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
   "crunchbase_news"
  ],
  "items": [
+  {
+   "feed": "techcrunch_venture",
+   "title": "T. Rowe Price raises $880M for late-stage startups",
+   "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+   "published": "Fri, 04 Dec 2026 00:38:56 +0000",
+   "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public."
+  },
   {
    "feed": "techcrunch_venture",
    "title": "Europe\u2019s Planet A looks beyond climate tech with new $215M fund",
@@ -140,11 +147,81 @@
    "summary": "Stephen Ward, a former Secret Service agent and Home Depot CISO, is preparing a second fund of roughly $250 million for Brightmind Partners."
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "Sequoia hits rewind, undoing 20 years of expansion",
-   "link": "https://techcrunch.com/2026/11/04/sequoia-hits-rewind-undoing-20-years-of-expansion/",
-   "published": "Wed, 04 Nov 2026 17:11:15 +0000",
-   "summary": "Sequoia is consolidating into a smaller, Bay Area\u2013centered firm, shutting down the programs and offices it built during a 20-year expansion while announcing roughly $10 billion in new funds."
+   "feed": "techcrunch_ai",
+   "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
+   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "published": "Fri, 04 Dec 2026 00:35:52 +0000",
+   "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "published": "Fri, 04 Dec 2026 00:14:12 +0000",
+   "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "published": "Thu, 03 Dec 2026 22:22:38 +0000",
+   "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "The most important indicator in AI hasn\u2019t turned red yet",
+   "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+   "published": "Thu, 03 Dec 2026 19:59:55 +0000",
+   "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Nvidia CEO Jensen Huang blamed supply chain \u2018leakages\u2019 for chip smuggling",
+   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "published": "Thu, 03 Dec 2026 19:52:11 +0000",
+   "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "\u2018The board did not ask me to leave,\u2019 Jensen Huang says",
+   "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+   "published": "Thu, 03 Dec 2026 17:36:34 +0000",
+   "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "published": "Thu, 03 Dec 2026 16:40:08 +0000",
+   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Aikido quadruples its valuation to $4B, becoming Europe\u2019s most valuable cybersecurity startup",
+   "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "published": "Thu, 03 Dec 2026 16:27:49 +0000",
+   "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Warren tears into Nvidia\u2019s Huang over China chip sales and Trump ties",
+   "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+   "published": "Thu, 03 Dec 2026 15:48:02 +0000",
+   "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Dew\u2019s new web browser is an Arc alternative with AI agents",
+   "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+   "published": "Thu, 03 Dec 2026 15:17:42 +0000",
+   "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+   "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+   "published": "Thu, 03 Dec 2026 14:20:33 +0000",
+   "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
   },
   {
    "feed": "techcrunch_ai",
@@ -208,83 +285,6 @@
    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
    "published": "Wed, 02 Dec 2026 13:01:50 +0000",
    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Motional goes driverless in Las Vegas",
-   "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-   "published": "Wed, 02 Dec 2026 13:00:00 +0000",
-   "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Sequoia, Index, and Bessemer back Ora\u2019s $75M bet to make the web ready for AI agents",
-   "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-   "published": "Wed, 02 Dec 2026 13:00:00 +0000",
-   "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "The unfolding Jensen Huang scandal: a timeline",
-   "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-   "published": "Tue, 01 Dec 2026 23:45:58 +0000",
-   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "You can now use Claude by talking to your Apple Watch",
-   "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-   "published": "Tue, 01 Dec 2026 23:25:16 +0000",
-   "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-   "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-   "published": "Tue, 01 Dec 2026 21:31:12 +0000",
-   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-   "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-   "published": "Tue, 01 Dec 2026 21:21:29 +0000",
-   "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "There\u2019s a lot of open-source robotics data all of a sudden",
-   "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-   "published": "Tue, 01 Dec 2026 20:50:04 +0000",
-   "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-   "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-   "published": "Tue, 01 Dec 2026 20:16:23 +0000",
-   "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Meta\u2019s Muse Charm is officially on sale",
-   "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-   "published": "Tue, 01 Dec 2026 20:11:18 +0000",
-   "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-   "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-   "published": "Tue, 01 Dec 2026 18:59:25 +0000",
-   "summary": "New independent safety evaluations find OpenAI and Anthropic\u2019s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise \u2018exhaust\u2019",
-   "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-   "published": "Tue, 01 Dec 2026 17:45:00 +0000",
-   "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
   }
  ]
 }
