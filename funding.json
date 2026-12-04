@@ -1,11 +1,18 @@
 {
- "fetched_at": "2026-12-04T16:22:55.829399+00:00",
+ "fetched_at": "2026-12-04T23:30:18.581201+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
   "crunchbase_news"
  ],
  "items": [
+  {
+   "feed": "techcrunch_venture",
+   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+   "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+   "published": "Fri, 04 Dec 2026 20:51:06 +0000",
+   "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India."
+  },
   {
    "feed": "techcrunch_venture",
    "title": "T. Rowe Price raises $880M for late-stage startups",
@@ -140,11 +147,25 @@
    "summary": "Sequoia pioneered the scouts model and many VC firms followed suit, but a consensus now seems to be forming that the model has reached its limits in its current form."
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "He arrested a hacker, then spent 18 months clearing his own name. Now he\u2019s a cybersecurity VC.",
-   "link": "https://techcrunch.com/2026/11/05/the-ex-secret-service-agent-who-flipped-a-hacker-is-now-raising-a-second-250m-cybersecurity-fund/",
-   "published": "Thu, 05 Nov 2026 17:30:00 +0000",
-   "summary": "Stephen Ward, a former Secret Service agent and Home Depot CISO, is preparing a second fund of roughly $250 million for Brightmind Partners."
+   "feed": "techcrunch_ai",
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "published": "Fri, 04 Dec 2026 22:07:35 +0000",
+   "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "published": "Fri, 04 Dec 2026 21:02:42 +0000",
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
+   "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "published": "Fri, 04 Dec 2026 18:52:15 +0000",
+   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
   },
   {
    "feed": "techcrunch_ai",
@@ -266,25 +287,74 @@
    "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-   "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-   "published": "Wed, 02 Dec 2026 16:00:00 +0000",
-   "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+   "feed": "crunchbase_news",
+   "title": "The Week\u2019s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
+   "link": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+   "published": "Fri, 04 Dec 2026 18:40:01 +0000",
+   "summary": "This week brought a bevy of ultra-large funding rounds, primarily for startups with an AI bent."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-   "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-   "published": "Wed, 02 Dec 2026 14:35:00 +0000",
-   "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
+   "feed": "crunchbase_news",
+   "title": "Biotech Startup Funding Hits Highest Level In Four Years",
+   "link": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
+   "published": "Fri, 04 Dec 2026 12:00:39 +0000",
+   "summary": "Companies at the intersection of biotech and AI have raised about $15 billion this year. That\u2019s more than double last year\u2019s total, and the highest on record by a long shot."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "AWS is making Anthropic Claude available on-premises for the first time",
-   "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-   "published": "Wed, 02 Dec 2026 14:00:00 +0000",
-   "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
+   "feed": "crunchbase_news",
+   "title": "Why European Founders Should Go To Silicon Valley Early",
+   "link": "https://news.crunchbase.com/startups/why-european-founders-should-go-to-silicon-valley-early/",
+   "published": "Fri, 04 Dec 2026 12:00:14 +0000",
+   "summary": "Silicon Valley's best investors have decided they can back Europe from California. What does that mean for European founders?"
+  },
+  {
+   "feed": "crunchbase_news",
+   "title": "Exclusive: Brazil\u2019s Fly Media Raises $10M To Bring Its Animated Characters To The U.S.",
+   "link": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
+   "published": "Thu, 03 Dec 2026 14:30:51 +0000",
+   "summary": "Malu Sinistra\u2019s bid to become Brazil\u2019s biggest influencer began in a series of short videos. Her animated soap opera now runs for half an hour or more each week on YouTube, and fans ask about her clothes and her life, according to Fly Media co-founder and CEO Victor \u201cEagle\u201d Trindade. Malu is one of several [&#8230;]"
+  },
+  {
+   "feed": "crunchbase_news",
+   "title": "11 Companies Raised More Than Half Of November\u2019s $50B In Startup Funding",
+   "link": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
+   "published": "Thu, 03 Dec 2026 12:00:32 +0000",
+   "summary": "Global venture funding rose 18% year over year to $50 billion in November, Crunchbase data shows. More than half of that money went to just 11 AI-related companies, each of which raised at least $500 million after already raising capital earlier this year. While the month&#8217;s biggest deal \u2014 Anthropic\u2019s record-setting IPO \u2014 happened outside the [&#8230;]"
+  },
+  {
+   "feed": "crunchbase_news",
+   "title": "The Frontier Is Now Priced. Next Comes The Hard Part.",
+   "link": "https://news.crunchbase.com/ai/anthropic-ipo-analysis-economic-impact-pricing-ai-alexander-kardos-nyheim-thomson-reuters-safe-sign-technologies/",
+   "published": "Thu, 03 Dec 2026 12:00:05 +0000",
+   "summary": "Capability describes what a system can do on its best day. Economic value depends on what it does every time, especially in complex settings where mistakes are expensive."
+  },
+  {
+   "feed": "crunchbase_news",
+   "title": "Biotech Megarounds Are On The Rise, Boosted By AI",
+   "link": "https://news.crunchbase.com/health-wellness-biotech/ai-megarounds-big-deals-data/",
+   "published": "Wed, 02 Dec 2026 12:00:59 +0000",
+   "summary": "This year has delivered a record-setting biotech round, and eight of the largest biotech funding rounds in the Crunchbase dataset closed in 2026 or 2025."
+  },
+  {
+   "feed": "crunchbase_news",
+   "title": "If Your Startup Can\u2019t Survive Your Week Off, You Built A Job, Not A Company",
+   "link": "https://news.crunchbase.com/workplace/startup-founder-leadership-advice-how-to-take-a-december-vacation/",
+   "published": "Wed, 02 Dec 2026 12:00:04 +0000",
+   "summary": "A company that can run for a week without its founder is worth more than one that can't."
+  },
+  {
+   "feed": "crunchbase_news",
+   "title": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO",
+   "link": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/",
+   "published": "Tue, 01 Dec 2026 12:00:43 +0000",
+   "summary": "Anthropic beat OpenAI to the public markets in 2026. Could 2027 be the ChatGPT maker\u2019s turn on Wall Street? OpenAI has already submitted a confidential draft registration statement for an initial public offering, and its president, Greg Brockman, said in November that he expects the company to be ready to go public next year. Some [&#8230;]"
+  },
+  {
+   "feed": "crunchbase_news",
+   "title": "A Venture Investor On What It Takes For AI To Earn More Enterprise Spending",
+   "link": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/",
+   "published": "Mon, 30 Nov 2026 12:00:05 +0000",
+   "summary": "When venture firm Madrona asked 150 senior executives about their companies\u2019 AI budgets, 74% said they expected to spend more over the next year. Yet 83% said their companies had put fewer than half of their AI pilots into everyday use over the previous year. Those findings, from Madrona\u2019s report \u201cHarnessing Enterprise Value \u2013 The [&#8230;]"
   }
  ]
 }
