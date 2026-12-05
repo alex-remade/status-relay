@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T23:30:18.581201+00:00",
+ "fetched_at": "2026-12-05T04:42:39.372794+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,20 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "published": "Sat, 05 Dec 2026 01:29:08 +0000",
+   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "published": "Sat, 05 Dec 2026 00:14:47 +0000",
+   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
    "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
    "published": "Fri, 04 Dec 2026 22:07:35 +0000",
@@ -271,20 +285,6 @@
    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
    "published": "Wed, 02 Dec 2026 19:29:16 +0000",
    "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-   "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-   "published": "Wed, 02 Dec 2026 17:02:00 +0000",
-   "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Nvidia CEO Jensen Huang\u2019s hearing in a word: Yikes",
-   "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-   "published": "Wed, 02 Dec 2026 16:55:23 +0000",
-   "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
   },
   {
    "feed": "crunchbase_news",
