@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T13:52:59.266774+00:00",
+ "fetched_at": "2026-12-05T21:51:24.339823+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,27 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+   "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "published": "Sat, 05 Dec 2026 20:22:40 +0000",
+   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "published": "Sat, 05 Dec 2026 18:51:03 +0000",
+   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Jensen Huang does not recall",
+   "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "published": "Sat, 05 Dec 2026 16:45:11 +0000",
+   "summary": "Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
    "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
    "published": "Sat, 05 Dec 2026 01:29:08 +0000",
@@ -264,27 +285,6 @@
    "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
    "published": "Thu, 03 Dec 2026 14:20:33 +0000",
    "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "published": "Thu, 03 Dec 2026 02:10:36 +0000",
-   "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019",
-   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "published": "Wed, 02 Dec 2026 20:46:53 +0000",
-   "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "published": "Wed, 02 Dec 2026 19:29:16 +0000",
-   "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
   },
   {
    "feed": "crunchbase_news",
