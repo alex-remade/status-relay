@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T11:44:11.930536+00:00",
+ "fetched_at": "2026-12-06T19:31:43.855614+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,13 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
+   "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "published": "Sun, 06 Dec 2026 16:32:36 +0000",
+   "summary": "Even Pangram CEO Max Spero thinks that it\u2019s a mistake to treat the startup\u2019s AI detection tool as \u201cinfallible.\u201d"
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
    "published": "Sat, 05 Dec 2026 20:22:40 +0000",
@@ -278,13 +285,6 @@
    "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
    "published": "Thu, 03 Dec 2026 15:17:42 +0000",
    "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-   "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-   "published": "Thu, 03 Dec 2026 14:20:33 +0000",
-   "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
   },
   {
    "feed": "crunchbase_news",
