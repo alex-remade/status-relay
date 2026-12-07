@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T19:31:43.855614+00:00",
+ "fetched_at": "2026-12-07T01:28:40.655678+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,27 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "published": "Sun, 06 Dec 2026 21:42:49 +0000",
+   "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "SNL lampoons the \u2018bipartisan whoopass\u2019 of Jensen Huang\u2019s Senate hearing",
+   "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "published": "Sun, 06 Dec 2026 21:03:40 +0000",
+   "summary": "This was probably inevitable."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
+   "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "published": "Sun, 06 Dec 2026 20:29:22 +0000",
+   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
    "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
    "published": "Sun, 06 Dec 2026 16:32:36 +0000",
@@ -264,27 +285,6 @@
    "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
    "published": "Thu, 03 Dec 2026 16:40:08 +0000",
    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe\u2019s most valuable cybersecurity startup",
-   "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-   "published": "Thu, 03 Dec 2026 16:27:49 +0000",
-   "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Warren tears into Nvidia\u2019s Huang over China chip sales and Trump ties",
-   "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-   "published": "Thu, 03 Dec 2026 15:48:02 +0000",
-   "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Dew\u2019s new web browser is an Arc alternative with AI agents",
-   "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-   "published": "Thu, 03 Dec 2026 15:17:42 +0000",
-   "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
   },
   {
    "feed": "crunchbase_news",
