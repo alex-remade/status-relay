@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T10:29:58.737386+00:00",
+ "fetched_at": "2026-12-08T00:01:15.983994+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,55 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "published": "Mon, 07 Dec 2026 23:21:34 +0000",
+   "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "published": "Mon, 07 Dec 2026 21:23:35 +0000",
+   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "published": "Mon, 07 Dec 2026 20:00:00 +0000",
+   "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "published": "Mon, 07 Dec 2026 15:47:33 +0000",
+   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "published": "Mon, 07 Dec 2026 14:09:15 +0000",
+   "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Cohere updates its open source transcription model, launches a nano version",
+   "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "published": "Mon, 07 Dec 2026 14:00:00 +0000",
+   "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+   "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "published": "Mon, 07 Dec 2026 13:00:00 +0000",
+   "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
    "published": "Sun, 06 Dec 2026 21:42:49 +0000",
@@ -155,7 +204,7 @@
   },
   {
    "feed": "techcrunch_ai",
-   "title": "SNL lampoons the \u2018bipartisan whoopass\u2019 of Jensen Huang\u2019s Senate hearing",
+   "title": "\u2018SNL\u2019 lampoons the \u2018bipartisan whoop-ass\u2019 of Jensen Huang\u2019s Senate hearing",
    "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
    "published": "Sun, 06 Dec 2026 21:03:40 +0000",
    "summary": "This was probably inevitable."
@@ -172,7 +221,7 @@
    "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
    "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
    "published": "Sun, 06 Dec 2026 16:32:36 +0000",
-   "summary": "Even Pangram CEO Max Spero thinks that it\u2019s a mistake to treat the startup\u2019s AI detection tool as \u201cinfallible.\u201d"
+   "summary": "Even Pangram CEO Max Spero thinks that it\u2019s a mistake to treat the startup\u2019s AI-detection tool as \u201cinfallible.\u201d"
   },
   {
    "feed": "techcrunch_ai",
@@ -236,55 +285,6 @@
    "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
    "published": "Fri, 04 Dec 2026 13:00:00 +0000",
    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
-   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-   "published": "Fri, 04 Dec 2026 00:35:52 +0000",
-   "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-   "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-   "published": "Fri, 04 Dec 2026 00:14:12 +0000",
-   "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-   "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-   "published": "Thu, 03 Dec 2026 22:22:38 +0000",
-   "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "The most important indicator in AI hasn\u2019t turned red yet",
-   "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-   "published": "Thu, 03 Dec 2026 19:59:55 +0000",
-   "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Nvidia CEO Jensen Huang blamed supply chain \u2018leakages\u2019 for chip smuggling",
-   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-   "published": "Thu, 03 Dec 2026 19:52:11 +0000",
-   "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "\u2018The board did not ask me to leave,\u2019 Jensen Huang says",
-   "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-   "published": "Thu, 03 Dec 2026 17:36:34 +0000",
-   "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-   "published": "Thu, 03 Dec 2026 16:40:08 +0000",
-   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
   },
   {
    "feed": "crunchbase_news",
