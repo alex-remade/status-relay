@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T06:51:29.415490+00:00",
+ "fetched_at": "2026-12-09T21:59:15.387930+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,97 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "published": "Wed, 09 Dec 2026 21:48:56 +0000",
+   "summary": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "published": "Wed, 09 Dec 2026 21:17:22 +0000",
+   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "published": "Wed, 09 Dec 2026 20:53:13 +0000",
+   "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "AI\u2019s Jevons paradox may be losing steam",
+   "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+   "published": "Wed, 09 Dec 2026 20:04:30 +0000",
+   "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Claude\u2019s new explore page will let you find artifacts created by your colleagues",
+   "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "published": "Wed, 09 Dec 2026 19:00:00 +0000",
+   "summary": "Anthropic is also releasing a curated page of public artifacts."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
+   "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "published": "Wed, 09 Dec 2026 17:50:19 +0000",
+   "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them \u2014 a messaging app \u2014 rather than requiring them to download a separate application just to run the AI assistant."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US",
+   "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+   "published": "Wed, 09 Dec 2026 17:47:47 +0000",
+   "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+   "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "published": "Wed, 09 Dec 2026 17:00:00 +0000",
+   "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "published": "Wed, 09 Dec 2026 16:30:00 +0000",
+   "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "published": "Wed, 09 Dec 2026 15:25:26 +0000",
+   "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "published": "Wed, 09 Dec 2026 14:30:00 +0000",
+   "summary": "Google has launched its own breed of cute little AI helpers."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else\u2019s, too",
+   "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "published": "Wed, 09 Dec 2026 14:00:00 +0000",
+   "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Reflection Robotics\u2019 new model aims to one-shot electronics manufacturing",
+   "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+   "published": "Wed, 09 Dec 2026 12:00:00 +0000",
+   "summary": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We told him stay stealth [&#8230;]"
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
    "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
    "published": "Tue, 08 Dec 2026 23:54:44 +0000",
@@ -196,95 +287,25 @@
    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-   "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-   "published": "Tue, 08 Dec 2026 17:00:38 +0000",
-   "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States."
+   "feed": "crunchbase_news",
+   "title": "Quantum Startup Funding Hits All-Time High",
+   "link": "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/",
+   "published": "Wed, 09 Dec 2026 19:33:00 +0000",
+   "summary": "Investors have poured just over $6.5 billion into seed- through growth-stage rounds for startups in the space this year, per Crunchbase data. That\u2019s up more than 60% from the previous record set in 2025."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "Google\u2019s Nano Banana 3 adds layers to take on pro image editing",
-   "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-   "published": "Tue, 08 Dec 2026 17:00:00 +0000",
-   "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns."
+   "feed": "crunchbase_news",
+   "title": "Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026",
+   "link": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
+   "published": "Wed, 09 Dec 2026 12:00:53 +0000",
+   "summary": "Foundational AI, robotics and aerospace were standout industries for venture investment in 2026, with funding to those sectors more than doubling and in the case of the first example, more than tripling, Crunchbase data shows."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "Nothing\u2019s $199 notetaking earbuds are the company\u2019s first bet at AI productivity",
-   "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-   "published": "Tue, 08 Dec 2026 16:00:00 +0000",
-   "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Nori launches an AI agent to help families manage their everyday lives",
-   "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-   "published": "Tue, 08 Dec 2026 16:00:00 +0000",
-   "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Nvidia keeps finding out about chip diversion from journalists",
-   "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-   "published": "Tue, 08 Dec 2026 15:47:40 +0000",
-   "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025"
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Roblox brings its AI game-creation tool Build to the US",
-   "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-   "published": "Tue, 08 Dec 2026 15:41:08 +0000",
-   "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-   "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-   "published": "Tue, 08 Dec 2026 15:01:22 +0000",
-   "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Grubhub co-founder\u2019s AI-native food-ordering startup Bites raises $6M",
-   "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-   "published": "Tue, 08 Dec 2026 14:00:00 +0000",
-   "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-   "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-   "published": "Tue, 08 Dec 2026 11:00:00 +0000",
-   "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Instinct and DoorDash team up for agent-led deliveries",
-   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-   "published": "Mon, 07 Dec 2026 23:21:34 +0000",
-   "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-   "published": "Mon, 07 Dec 2026 21:23:35 +0000",
-   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Suno wants to redefine what counts as AI-generated music with new label",
-   "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-   "published": "Mon, 07 Dec 2026 20:00:00 +0000",
-   "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-   "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-   "published": "Mon, 07 Dec 2026 15:47:33 +0000",
-   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+   "feed": "crunchbase_news",
+   "title": "When AI Changes The Investment Thesis, Should VCs Build, Partner Or Pursue M&A?",
+   "link": "https://news.crunchbase.com/business/ai-startup-investment-thesis-acquisition-strategy-itay-sagie/",
+   "published": "Wed, 09 Dec 2026 12:00:47 +0000",
+   "summary": "A company can be worth backing even when the next chapter looks different from the one in the original investment memo. One of the best things a venture partner can do now is help founders see options they couldn\u2019t see from inside the business."
   },
   {
    "feed": "crunchbase_news",
@@ -334,27 +355,6 @@
    "link": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
    "published": "Thu, 03 Dec 2026 12:00:32 +0000",
    "summary": "Global venture funding rose 18% year over year to $50 billion in November, Crunchbase data shows. More than half of that money went to just 11 AI-related companies, each of which raised at least $500 million after already raising capital earlier this year. While the month&#8217;s biggest deal \u2014 Anthropic\u2019s record-setting IPO \u2014 happened outside the [&#8230;]"
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "The Frontier Is Now Priced. Next Comes The Hard Part.",
-   "link": "https://news.crunchbase.com/ai/anthropic-ipo-analysis-economic-impact-pricing-ai-alexander-kardos-nyheim-thomson-reuters-safe-sign-technologies/",
-   "published": "Thu, 03 Dec 2026 12:00:05 +0000",
-   "summary": "Capability describes what a system can do on its best day. Economic value depends on what it does every time, especially in complex settings where mistakes are expensive."
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "Biotech Megarounds Are On The Rise, Boosted By AI",
-   "link": "https://news.crunchbase.com/health-wellness-biotech/ai-megarounds-big-deals-data/",
-   "published": "Wed, 02 Dec 2026 12:00:59 +0000",
-   "summary": "This year has delivered a record-setting biotech round, and eight of the largest biotech funding rounds in the Crunchbase dataset closed in 2026 or 2025."
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "If Your Startup Can\u2019t Survive Your Week Off, You Built A Job, Not A Company",
-   "link": "https://news.crunchbase.com/workplace/startup-founder-leadership-advice-how-to-take-a-december-vacation/",
-   "published": "Wed, 02 Dec 2026 12:00:04 +0000",
-   "summary": "A company that can run for a week without its founder is worth more than one that can't."
   }
  ]
 }
