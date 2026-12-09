@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T22:11:09.116459+00:00",
+ "fetched_at": "2026-12-09T06:51:29.415490+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,20 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
+   "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+   "published": "Tue, 08 Dec 2026 23:54:44 +0000",
+   "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+   "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "published": "Tue, 08 Dec 2026 23:06:51 +0000",
+   "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
    "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
    "published": "Tue, 08 Dec 2026 20:32:13 +0000",
@@ -197,17 +211,17 @@
   },
   {
    "feed": "techcrunch_ai",
-   "title": "Nori launches an AI agent to help families manage their everyday lives",
-   "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-   "published": "Tue, 08 Dec 2026 16:00:00 +0000",
-   "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
-  },
-  {
-   "feed": "techcrunch_ai",
    "title": "Nothing\u2019s $199 notetaking earbuds are the company\u2019s first bet at AI productivity",
    "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
    "published": "Tue, 08 Dec 2026 16:00:00 +0000",
    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Nori launches an AI agent to help families manage their everyday lives",
+   "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+   "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+   "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
   },
   {
    "feed": "techcrunch_ai",
@@ -218,10 +232,10 @@
   },
   {
    "feed": "techcrunch_ai",
-   "title": "Roblox brings its AI game creation tool Build to the US",
+   "title": "Roblox brings its AI game-creation tool Build to the US",
    "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
    "published": "Tue, 08 Dec 2026 15:41:08 +0000",
-   "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games."
+   "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games."
   },
   {
    "feed": "techcrunch_ai",
@@ -232,7 +246,7 @@
   },
   {
    "feed": "techcrunch_ai",
-   "title": "Grubhub co-founder\u2019s AI-native food ordering startup Bites raises $6 million",
+   "title": "Grubhub co-founder\u2019s AI-native food-ordering startup Bites raises $6M",
    "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
    "published": "Tue, 08 Dec 2026 14:00:00 +0000",
    "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats."
@@ -271,20 +285,6 @@
    "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
    "published": "Mon, 07 Dec 2026 15:47:33 +0000",
    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-   "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-   "published": "Mon, 07 Dec 2026 14:09:15 +0000",
-   "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Cohere updates its open source transcription model, launches a nano version",
-   "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-   "published": "Mon, 07 Dec 2026 14:00:00 +0000",
-   "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
   },
   {
    "feed": "crunchbase_news",
