@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T21:59:15.387930+00:00",
+ "fetched_at": "2026-12-10T10:20:25.210769+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,10 +148,38 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+   "published": "Thu, 10 Dec 2026 02:00:00 +0000",
+   "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "published": "Thu, 10 Dec 2026 00:38:14 +0000",
+   "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Former product chief at X launches trust infrastructure startup called Foil",
+   "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "published": "Wed, 09 Dec 2026 22:26:39 +0000",
+   "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "published": "Wed, 09 Dec 2026 22:19:32 +0000",
+   "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
    "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
    "published": "Wed, 09 Dec 2026 21:48:56 +0000",
-   "summary": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
+   "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
   },
   {
    "feed": "techcrunch_ai",
@@ -225,7 +253,7 @@
   },
   {
    "feed": "techcrunch_ai",
-   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else\u2019s, too",
+   "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else\u2019s too",
    "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
    "published": "Wed, 09 Dec 2026 14:00:00 +0000",
    "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy."
@@ -257,34 +285,6 @@
    "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
    "published": "Tue, 08 Dec 2026 20:32:13 +0000",
    "summary": "\u201cWhen you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,\u201d Kong told TechCrunch. \u201cAnd we think that's a huge missing link within agents today\u201d"
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Interesting fact: Nvidia took Enron\u2019s place on the S&P 500",
-   "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-   "published": "Tue, 08 Dec 2026 20:08:46 +0000",
-   "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-   "published": "Tue, 08 Dec 2026 19:45:07 +0000",
-   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-   "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-   "published": "Tue, 08 Dec 2026 18:04:02 +0000",
-   "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-   "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-   "published": "Tue, 08 Dec 2026 18:00:00 +0000",
-   "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
   },
   {
    "feed": "crunchbase_news",
