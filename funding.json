@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T03:41:26.069150+00:00",
+ "fetched_at": "2026-12-11T20:13:18.343512+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -8,8 +8,8 @@
  "items": [
   {
    "feed": "techcrunch_venture",
-   "title": "StrictlyVC\u2019s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-   "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+   "title": "StrictlyVC\u2019s going to Google X: Join Astro Teller and Gideon Yu February 4",
+   "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
    "published": "Thu, 10 Dec 2026 22:56:36 +0000",
    "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex."
   },
@@ -148,10 +148,38 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "published": "Fri, 11 Dec 2026 16:10:27 +0000",
+   "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "published": "Fri, 11 Dec 2026 16:05:06 +0000",
+   "summary": "U.S. officials are exploring \u201csoft nationalization\u201d of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley\u2019s most sought-after frontier AI researchers."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Jensen Huang had another bad day in Congress",
+   "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+   "published": "Fri, 11 Dec 2026 15:59:27 +0000",
+   "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "published": "Fri, 11 Dec 2026 07:41:20 +0000",
+   "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
    "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
    "published": "Fri, 11 Dec 2026 00:55:42 +0000",
-   "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+   "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
   },
   {
    "feed": "techcrunch_ai",
@@ -259,32 +287,18 @@
    "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "AI\u2019s Jevons paradox may be losing steam",
-   "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-   "published": "Wed, 09 Dec 2026 20:04:30 +0000",
-   "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks."
+   "feed": "crunchbase_news",
+   "title": "The Week\u2019s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
+   "link": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
+   "published": "Fri, 11 Dec 2026 18:58:13 +0000",
+   "summary": "Startup investors were in high-spending holiday spirits this week, backing an above-average number of rounds in the multiple hundreds of millions, as well as a $10 billion financing for Jeff Bezos\u2019 space venture Blue Origin."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "Claude\u2019s new explore page will let you find artifacts created by your colleagues",
-   "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-   "published": "Wed, 09 Dec 2026 19:00:00 +0000",
-   "summary": "Anthropic is also releasing a curated page of public artifacts."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
-   "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-   "published": "Wed, 09 Dec 2026 17:50:19 +0000",
-   "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them \u2014 a messaging app \u2014 rather than requiring them to download a separate application just to run the AI assistant."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US",
-   "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-   "published": "Wed, 09 Dec 2026 17:47:47 +0000",
-   "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
+   "feed": "crunchbase_news",
+   "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
+   "link": "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/",
+   "published": "Fri, 11 Dec 2026 12:00:38 +0000",
+   "summary": "Global fintech funding fell 21% year over year in the third quarter, and deal count dropped nearly 31%, our data shows. Looking ahead to 2027, venture investors see room for AI to lower the cost of lending and other financial services, but they differ on whether those opportunities will translate into funding for more startups."
   },
   {
    "feed": "crunchbase_news",
@@ -341,20 +355,6 @@
    "link": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
    "published": "Tue, 08 Dec 2026 15:00:32 +0000",
    "summary": "ContextPath, a London-based startup founded by two former Meta engineers who helped build WhatsApp Business Messaging, has raised $6.5 million in its first outside funding round, it tells Crunchbase News exclusively. The startup is making its public debut with software designed to help businesses decide which tasks to automate and keep their AI tools up [&#8230;]"
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "Crunchbase Predicts: What Startup Buyers Will Look For In 2027",
-   "link": "https://news.crunchbase.com/ma/ai-startup-acquisition-predictions-outlook-2027-companies-agentic-genai/",
-   "published": "Tue, 08 Dec 2026 12:00:07 +0000",
-   "summary": "Industry sources who spoke with Crunchbase News expect startup acquisitions to pick up in 2027 as more companies opt to buy AI technology, while Crunchbase predictive intelligence points to generative AI and agentic AI startups as the likeliest targets."
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "The Week\u2019s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
-   "link": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
-   "published": "Fri, 04 Dec 2026 18:40:01 +0000",
-   "summary": "This week brought a bevy of ultra-large funding rounds, primarily for startups with an AI bent."
   }
  ]
 }
