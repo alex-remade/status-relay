@@ -1,11 +1,18 @@
 {
- "fetched_at": "2026-12-10T10:20:25.210769+00:00",
+ "fetched_at": "2026-12-11T03:41:26.069150+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
   "crunchbase_news"
  ],
  "items": [
+  {
+   "feed": "techcrunch_venture",
+   "title": "StrictlyVC\u2019s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+   "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+   "published": "Thu, 10 Dec 2026 22:56:36 +0000",
+   "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex."
+  },
   {
    "feed": "techcrunch_venture",
    "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
@@ -140,11 +147,67 @@
    "summary": "A new report claims Sequoia's recent changes undo the legacy of the firm's former steward."
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "Sequoia shutting down its Scouts program marks the end of an era",
-   "link": "https://techcrunch.com/2026/11/06/sequoia-shutting-down-its-scouts-program-marks-the-end-of-an-era/",
-   "published": "Sat, 07 Nov 2026 05:01:54 +0000",
-   "summary": "Sequoia pioneered the scouts model and many VC firms followed suit, but a consensus now seems to be forming that the model has reached its limits in its current form."
+   "feed": "techcrunch_ai",
+   "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
+   "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "published": "Fri, 11 Dec 2026 00:55:42 +0000",
+   "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
+   "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "published": "Thu, 10 Dec 2026 21:20:03 +0000",
+   "summary": "The embattled Nvidia CEO testified in Congress for the third time this month."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Google engineer resigns over \u2018reckless pace of AI development\u2019",
+   "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "published": "Thu, 10 Dec 2026 21:14:59 +0000",
+   "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "published": "Thu, 10 Dec 2026 18:49:39 +0000",
+   "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "published": "Thu, 10 Dec 2026 16:39:55 +0000",
+   "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "published": "Thu, 10 Dec 2026 16:00:00 +0000",
+   "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place",
+   "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "published": "Thu, 10 Dec 2026 15:20:13 +0000",
+   "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
+   "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "published": "Thu, 10 Dec 2026 14:58:02 +0000",
+   "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "published": "Thu, 10 Dec 2026 13:00:00 +0000",
+   "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
   },
   {
    "feed": "techcrunch_ai",
@@ -224,67 +287,32 @@
    "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-   "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-   "published": "Wed, 09 Dec 2026 17:00:00 +0000",
-   "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
+   "feed": "crunchbase_news",
+   "title": "Defense Tech Startup Funding Triples In 2026, Surging Past Last Year\u2019s Record Level",
+   "link": "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/",
+   "published": "Thu, 10 Dec 2026 18:24:17 +0000",
+   "summary": "Funding to companies in Crunchbase\u2019s military, national security and law enforcement categories hit a staggering $38.6 billion in 2026, more than triple the record set just a year earlier."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-   "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-   "published": "Wed, 09 Dec 2026 16:30:00 +0000",
-   "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country."
+   "feed": "crunchbase_news",
+   "title": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
+   "link": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
+   "published": "Thu, 10 Dec 2026 13:00:05 +0000",
+   "summary": "Lenora Health, a New York-based startup that manages health benefits for employers with roughly 250 to 3,000 workers, has raised $7.5 million in a growth round led by Edison Partners."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-   "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-   "published": "Wed, 09 Dec 2026 15:25:26 +0000",
-   "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms."
+   "feed": "crunchbase_news",
+   "title": "Public Companies Spent Record Sums Buying Startups This Year",
+   "link": "https://news.crunchbase.com/ma/public-company-startup-acquisitions-2026-spacex-cursor-nvda-hugging-face-data/",
+   "published": "Thu, 10 Dec 2026 12:00:31 +0000",
+   "summary": "Public companies are putting unprecedented sums into startup acquisitions this year, Crunchbase data shows."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-   "published": "Wed, 09 Dec 2026 14:30:00 +0000",
-   "summary": "Google has launched its own breed of cute little AI helpers."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else\u2019s too",
-   "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-   "published": "Wed, 09 Dec 2026 14:00:00 +0000",
-   "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Reflection Robotics\u2019 new model aims to one-shot electronics manufacturing",
-   "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-   "published": "Wed, 09 Dec 2026 12:00:00 +0000",
-   "summary": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We told him stay stealth [&#8230;]"
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
-   "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-   "published": "Tue, 08 Dec 2026 23:54:44 +0000",
-   "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-   "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-   "published": "Tue, 08 Dec 2026 23:06:51 +0000",
-   "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-   "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-   "published": "Tue, 08 Dec 2026 20:32:13 +0000",
-   "summary": "\u201cWhen you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,\u201d Kong told TechCrunch. \u201cAnd we think that's a huge missing link within agents today\u201d"
+   "feed": "crunchbase_news",
+   "title": "The Single Point Of Failure: 3 Venture Predictions For 2027",
+   "link": "https://news.crunchbase.com/venture/funding-concentration-liquidity-bigger-deals-bets-2027-forecast/",
+   "published": "Thu, 10 Dec 2026 12:00:04 +0000",
+   "summary": "Venture spent 2026 betting that bigger is safer. In 2027, it finds out what happens when everything rides on one outcome, writes SC Moatti of Mighty Capital."
   },
   {
    "feed": "crunchbase_news",
@@ -327,34 +355,6 @@
    "link": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
    "published": "Fri, 04 Dec 2026 18:40:01 +0000",
    "summary": "This week brought a bevy of ultra-large funding rounds, primarily for startups with an AI bent."
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "Biotech Startup Funding Hits Highest Level In Four Years",
-   "link": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
-   "published": "Fri, 04 Dec 2026 12:00:39 +0000",
-   "summary": "Companies at the intersection of biotech and AI have raised about $15 billion this year. That\u2019s more than double last year\u2019s total, and the highest on record by a long shot."
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "Why European Founders Should Go To Silicon Valley Early",
-   "link": "https://news.crunchbase.com/startups/why-european-founders-should-go-to-silicon-valley-early/",
-   "published": "Fri, 04 Dec 2026 12:00:14 +0000",
-   "summary": "Silicon Valley's best investors have decided they can back Europe from California. What does that mean for European founders?"
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "Exclusive: Brazil\u2019s Fly Media Raises $10M To Bring Its Animated Characters To The U.S.",
-   "link": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
-   "published": "Thu, 03 Dec 2026 14:30:51 +0000",
-   "summary": "Malu Sinistra\u2019s bid to become Brazil\u2019s biggest influencer began in a series of short videos. Her animated soap opera now runs for half an hour or more each week on YouTube, and fans ask about her clothes and her life, according to Fly Media co-founder and CEO Victor \u201cEagle\u201d Trindade. Malu is one of several [&#8230;]"
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "11 Companies Raised More Than Half Of November\u2019s $50B In Startup Funding",
-   "link": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
-   "published": "Thu, 03 Dec 2026 12:00:32 +0000",
-   "summary": "Global venture funding rose 18% year over year to $50 billion in November, Crunchbase data shows. More than half of that money went to just 11 AI-related companies, each of which raised at least $500 million after already raising capital earlier this year. While the month&#8217;s biggest deal \u2014 Anthropic\u2019s record-setting IPO \u2014 happened outside the [&#8230;]"
   }
  ]
 }
