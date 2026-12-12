@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T20:13:18.343512+00:00",
+ "fetched_at": "2026-12-12T10:37:20.751218+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,20 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Zoox co-founder\u2019s newest project is a shape-shifting delivery robot",
+   "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "published": "Sat, 12 Dec 2026 00:11:21 +0000",
+   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "published": "Fri, 11 Dec 2026 20:57:05 +0000",
+   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
    "published": "Fri, 11 Dec 2026 16:10:27 +0000",
@@ -165,7 +179,7 @@
    "title": "Jensen Huang had another bad day in Congress",
    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
    "published": "Fri, 11 Dec 2026 15:59:27 +0000",
-   "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
+   "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
   },
   {
    "feed": "techcrunch_ai",
@@ -271,20 +285,6 @@
    "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
    "published": "Wed, 09 Dec 2026 21:48:56 +0000",
    "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-   "published": "Wed, 09 Dec 2026 21:17:22 +0000",
-   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-   "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-   "published": "Wed, 09 Dec 2026 20:53:13 +0000",
-   "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
   },
   {
    "feed": "crunchbase_news",
