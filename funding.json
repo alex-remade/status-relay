@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T10:37:20.751218+00:00",
+ "fetched_at": "2026-12-13T02:25:06.894194+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,27 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "published": "Sat, 12 Dec 2026 20:50:56 +0000",
+   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "published": "Sat, 12 Dec 2026 18:00:00 +0000",
+   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "published": "Sat, 12 Dec 2026 17:27:55 +0000",
+   "summary": "OpenAI reportedly missed most of its revenue targets in November."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Zoox co-founder\u2019s newest project is a shape-shifting delivery robot",
    "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
    "published": "Sat, 12 Dec 2026 00:11:21 +0000",
@@ -264,27 +285,6 @@
    "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
    "published": "Thu, 10 Dec 2026 00:38:14 +0000",
    "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Former product chief at X launches trust infrastructure startup called Foil",
-   "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-   "published": "Wed, 09 Dec 2026 22:26:39 +0000",
-   "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-   "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-   "published": "Wed, 09 Dec 2026 22:19:32 +0000",
-   "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
-   "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-   "published": "Wed, 09 Dec 2026 21:48:56 +0000",
-   "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
   },
   {
    "feed": "crunchbase_news",
