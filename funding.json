@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T16:37:46.384410+00:00",
+ "fetched_at": "2026-12-14T06:48:43.478139+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,20 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "published": "Sun, 13 Dec 2026 21:51:05 +0000",
+   "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Claude users\u2019 biggest request is AI safety",
+   "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "published": "Sun, 13 Dec 2026 19:33:17 +0000",
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "There\u2019s more to the AI viking slop that\u2019s circulating the internet",
    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
    "published": "Sun, 13 Dec 2026 16:00:00 +0000",
@@ -271,20 +285,6 @@
    "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
    "published": "Thu, 10 Dec 2026 15:20:13 +0000",
    "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
-   "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-   "published": "Thu, 10 Dec 2026 14:58:02 +0000",
-   "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-   "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-   "published": "Thu, 10 Dec 2026 13:00:00 +0000",
-   "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
   },
   {
    "feed": "crunchbase_news",
