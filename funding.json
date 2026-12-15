@@ -1,11 +1,18 @@
 {
- "fetched_at": "2026-12-15T02:57:03.425957+00:00",
+ "fetched_at": "2026-12-15T22:55:47.140356+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
   "crunchbase_news"
  ],
  "items": [
+  {
+   "feed": "techcrunch_venture",
+   "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+   "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+   "published": "Tue, 15 Dec 2026 18:44:04 +0000",
+   "summary": "The fund will value Stripe at $159 billion."
+  },
   {
    "feed": "techcrunch_venture",
    "title": "StrictlyVC\u2019s going to Google X: Join Astro Teller and Gideon Yu February 4",
@@ -140,15 +147,71 @@
    "summary": "Former SignalFire investor Sahir Raoof raises $27.5 million for new fund targeting AI in pharma."
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "Sequoia partners reportedly blindsided when Roelof Botha joined SpaceX board",
-   "link": "https://techcrunch.com/2026/11/08/sequoia-partners-reportedly-blindsided-when-roelof-botha-joined-spacex-board/",
-   "published": "Sun, 08 Nov 2026 19:51:30 +0000",
-   "summary": "A new report claims Sequoia's recent changes undo the legacy of the firm's former steward."
+   "feed": "techcrunch_ai",
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "published": "Tue, 15 Dec 2026 21:34:10 +0000",
+   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
   },
   {
    "feed": "techcrunch_ai",
-   "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build out",
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "published": "Tue, 15 Dec 2026 20:49:47 +0000",
+   "summary": "The virus works by altering a targets\u2019 configuration files, which are read every time an AI agent begins a session."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "published": "Tue, 15 Dec 2026 20:28:45 +0000",
+   "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "AI agents are running into a busywork problem",
+   "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "published": "Tue, 15 Dec 2026 19:48:51 +0000",
+   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they\u2019re actually getting done."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "published": "Tue, 15 Dec 2026 15:11:14 +0000",
+   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "published": "Tue, 15 Dec 2026 14:00:00 +0000",
+   "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "published": "Tue, 15 Dec 2026 12:41:58 +0000",
+   "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Claude now lets you create widgets on iOS and Android",
+   "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "published": "Tue, 15 Dec 2026 12:24:20 +0000",
+   "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Neuralwatt says it can double inference capacity without new power plants \u2014 here\u2019s how",
+   "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+   "published": "Tue, 15 Dec 2026 12:00:00 +0000",
+   "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build-out",
    "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
    "published": "Tue, 15 Dec 2026 00:46:47 +0000",
    "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
@@ -224,67 +287,18 @@
    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "published": "Sat, 12 Dec 2026 18:00:00 +0000",
-   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+   "feed": "crunchbase_news",
+   "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year\u2019s Largest Agtech Deal",
+   "link": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+   "published": "Tue, 15 Dec 2026 19:09:00 +0000",
+   "summary": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector\u2019s most heavily funded companies, a startup that makes a tech-enabled tracking collar for cattle. Globally, startups related to agriculture and farming have raised $3.6 billion across 604 [&#8230;]"
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "published": "Sat, 12 Dec 2026 17:27:55 +0000",
-   "summary": "OpenAI reportedly missed most of its revenue targets in November."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Zoox co-founder\u2019s newest project is a shape-shifting delivery robot",
-   "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-   "published": "Sat, 12 Dec 2026 00:11:21 +0000",
-   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-   "published": "Fri, 11 Dec 2026 20:57:05 +0000",
-   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-   "published": "Fri, 11 Dec 2026 16:10:27 +0000",
-   "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-   "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-   "published": "Fri, 11 Dec 2026 16:05:06 +0000",
-   "summary": "U.S. officials are exploring \u201csoft nationalization\u201d of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley\u2019s most sought-after frontier AI researchers."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Jensen Huang had another bad day in Congress",
-   "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-   "published": "Fri, 11 Dec 2026 15:59:27 +0000",
-   "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-   "published": "Fri, 11 Dec 2026 07:41:20 +0000",
-   "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
-   "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-   "published": "Fri, 11 Dec 2026 00:55:42 +0000",
-   "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+   "feed": "crunchbase_news",
+   "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+   "link": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+   "published": "Tue, 15 Dec 2026 12:00:50 +0000",
+   "summary": "Though SpaceX and Anthropic shares are up since their debuts, aftermarket performance of more traditionally-sized offerings, is more of a mixed bag. We saw a few stellar performers among this year\u2019s startup IPOs, but several of the larger offerings posted disappointing returns."
   },
   {
    "feed": "crunchbase_news",
@@ -341,20 +355,6 @@
    "link": "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/",
    "published": "Wed, 09 Dec 2026 19:33:00 +0000",
    "summary": "Investors have poured just over $6.5 billion into seed- through growth-stage rounds for startups in the space this year, per Crunchbase data. That\u2019s up more than 60% from the previous record set in 2025."
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026",
-   "link": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
-   "published": "Wed, 09 Dec 2026 12:00:53 +0000",
-   "summary": "Foundational AI, robotics and aerospace were standout industries for venture investment in 2026, with funding to those sectors more than doubling and in the case of the first example, more than tripling, Crunchbase data shows."
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "When AI Changes The Investment Thesis, Should VCs Build, Partner Or Pursue M&A?",
-   "link": "https://news.crunchbase.com/business/ai-startup-investment-thesis-acquisition-strategy-itay-sagie/",
-   "published": "Wed, 09 Dec 2026 12:00:47 +0000",
-   "summary": "A company can be worth backing even when the next chapter looks different from the one in the original investment memo. One of the best things a venture partner can do now is help founders see options they couldn\u2019t see from inside the business."
   }
  ]
 }
