@@ -1,11 +1,18 @@
 {
- "fetched_at": "2026-12-15T22:55:47.140356+00:00",
+ "fetched_at": "2026-12-16T10:10:41.303095+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
   "crunchbase_news"
  ],
  "items": [
+  {
+   "feed": "techcrunch_venture",
+   "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+   "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+   "published": "Wed, 16 Dec 2026 00:30:00 +0000",
+   "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million."
+  },
   {
    "feed": "techcrunch_venture",
    "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
@@ -140,11 +147,25 @@
    "summary": "Entering into the world of venture capital has never been easy, especially as a first-time fund manager. But it's especially daunting right now. Olaf Sakkers has spent the past five years proving that difficult doesn't mean impossible."
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "Proximal Ventures raises debut fund to back startups bringing AI to drug development",
-   "link": "https://techcrunch.com/2026/11/10/proximal-ventures-raises-debut-fund-to-back-startups-bringing-ai-to-drug-development/",
-   "published": "Tue, 10 Nov 2026 20:47:05 +0000",
-   "summary": "Former SignalFire investor Sahir Raoof raises $27.5 million for new fund targeting AI in pharma."
+   "feed": "techcrunch_ai",
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "published": "Wed, 16 Dec 2026 03:42:00 +0000",
+   "summary": "Muse app will be available only on iOS in India at launch"
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "published": "Tue, 15 Dec 2026 23:48:41 +0000",
+   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
+   "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "published": "Tue, 15 Dec 2026 23:35:00 +0000",
+   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
   },
   {
    "feed": "techcrunch_ai",
@@ -158,7 +179,7 @@
    "title": "A new kind of cyberattack is targeting coding agents",
    "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
    "published": "Tue, 15 Dec 2026 20:49:47 +0000",
-   "summary": "The virus works by altering a targets\u2019 configuration files, which are read every time an AI agent begins a session."
+   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
   },
   {
    "feed": "techcrunch_ai",
@@ -264,27 +285,6 @@
    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
    "published": "Sun, 13 Dec 2026 19:33:17 +0000",
    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "There\u2019s more to the AI Viking slop that\u2019s circulating on the internet",
-   "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-   "published": "Sun, 13 Dec 2026 16:00:00 +0000",
-   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-   "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-   "published": "Sun, 13 Dec 2026 15:00:00 +0000",
-   "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Google may have paused its work with data-labeling startup Mercor",
-   "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "published": "Sat, 12 Dec 2026 20:50:56 +0000",
-   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
   },
   {
    "feed": "crunchbase_news",
