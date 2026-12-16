@@ -1,11 +1,18 @@
 {
- "fetched_at": "2026-12-16T10:10:41.303095+00:00",
+ "fetched_at": "2026-12-16T19:58:19.508037+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
   "crunchbase_news"
  ],
  "items": [
+  {
+   "feed": "techcrunch_venture",
+   "title": "Orange Collective has a new playbook for AI-native venture capital",
+   "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+   "published": "Wed, 16 Dec 2026 15:15:05 +0000",
+   "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund."
+  },
   {
    "feed": "techcrunch_venture",
    "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
@@ -140,18 +147,53 @@
    "summary": "This is the investment firm's largest fund to date."
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "Olaf Sakkers is betting he can beat the emerging-manager squeeze",
-   "link": "https://techcrunch.com/2026/11/11/olaf-sakkers-is-betting-he-can-beat-the-emerging-manager-squeeze/",
-   "published": "Wed, 11 Nov 2026 20:04:28 +0000",
-   "summary": "Entering into the world of venture capital has never been easy, especially as a first-time fund manager. But it's especially daunting right now. Olaf Sakkers has spent the past five years proving that difficult doesn't mean impossible."
+   "feed": "techcrunch_ai",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "published": "Wed, 16 Dec 2026 19:13:34 +0000",
+   "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "published": "Wed, 16 Dec 2026 18:00:00 +0000",
+   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "published": "Wed, 16 Dec 2026 17:39:53 +0000",
+   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Ramp\u2019s valuation nearly doubles in 6 months with $3B raise",
+   "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "published": "Wed, 16 Dec 2026 15:54:58 +0000",
+   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "published": "Wed, 16 Dec 2026 15:34:04 +0000",
+   "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "published": "Wed, 16 Dec 2026 14:00:00 +0000",
+   "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
   },
   {
    "feed": "techcrunch_ai",
    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
    "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
    "published": "Wed, 16 Dec 2026 03:42:00 +0000",
-   "summary": "Muse app will be available only on iOS in India at launch"
+   "summary": "The Muse app will be available only on iOS in India at launch."
   },
   {
    "feed": "techcrunch_ai",
@@ -245,46 +287,11 @@
    "summary": "Perplexity's pivot to enterprise AI is working."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
-   "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-   "published": "Mon, 14 Dec 2026 19:38:11 +0000",
-   "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
-   "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-   "published": "Mon, 14 Dec 2026 19:32:28 +0000",
-   "summary": "Apple says it\u2019s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-   "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-   "published": "Mon, 14 Dec 2026 17:00:00 +0000",
-   "summary": "Cooling AI chips has become one of the industry\u2019s most stubborn and expensive bottlenecks."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Google\u2019s new Gemini agent takes on Muse and Instinct",
-   "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-   "published": "Mon, 14 Dec 2026 17:00:00 +0000",
-   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-   "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-   "published": "Sun, 13 Dec 2026 21:51:05 +0000",
-   "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Claude users\u2019 biggest request is AI safety",
-   "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-   "published": "Sun, 13 Dec 2026 19:33:17 +0000",
-   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+   "feed": "crunchbase_news",
+   "title": "New Unicorns Hit A 2026 Low In November As Anthropic\u2019s IPO Took Nearly $1T Off The Leaderboard",
+   "link": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
+   "published": "Wed, 16 Dec 2026 12:00:45 +0000",
+   "summary": "A total of 23 companies joined The Crunchbase Unicorn Board in November, the fewest in any month so far this year. The board\u2019s more than 1,900 companies are now worth a combined $9.4 trillion, per Crunchbase, as Anthropic went public last month and took its nearly $1 trillion private valuation with it. Thirteen of November\u2019s [&#8230;]"
   },
   {
    "feed": "crunchbase_news",
@@ -348,13 +355,6 @@
    "link": "https://news.crunchbase.com/venture/funding-concentration-liquidity-bigger-deals-bets-2027-forecast/",
    "published": "Thu, 10 Dec 2026 12:00:04 +0000",
    "summary": "Venture spent 2026 betting that bigger is safer. In 2027, it finds out what happens when everything rides on one outcome, writes SC Moatti of Mighty Capital."
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "Quantum Startup Funding Hits All-Time High",
-   "link": "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/",
-   "published": "Wed, 09 Dec 2026 19:33:00 +0000",
-   "summary": "Investors have poured just over $6.5 billion into seed- through growth-stage rounds for startups in the space this year, per Crunchbase data. That\u2019s up more than 60% from the previous record set in 2025."
   }
  ]
 }
