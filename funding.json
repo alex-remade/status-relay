@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T07:44:24.380939+00:00",
+ "fetched_at": "2026-12-17T14:40:17.155476+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,13 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019",
+   "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "published": "Thu, 17 Dec 2026 14:30:22 +0000",
+   "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "How Higgsfield built a fast-growing business around AI video",
    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
    "published": "Thu, 17 Dec 2026 04:53:24 +0000",
@@ -280,11 +287,11 @@
    "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "AI agents are running into a busywork problem",
-   "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-   "published": "Tue, 15 Dec 2026 19:48:51 +0000",
-   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they\u2019re actually getting done."
+   "feed": "crunchbase_news",
+   "title": "Why This VC Plans His Exit Before He Even Invests",
+   "link": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
+   "published": "Thu, 17 Dec 2026 12:00:51 +0000",
+   "summary": "Here's why Navigate Ventures typically invests $1 million to $2 million in enterprise software startups, then helps those companies find a growth investor willing to buy Navigate\u2019s shares alongside a fresh investment in the company."
   },
   {
    "feed": "crunchbase_news",
@@ -348,13 +355,6 @@
    "link": "https://news.crunchbase.com/ma/public-company-startup-acquisitions-2026-spacex-cursor-nvda-hugging-face-data/",
    "published": "Thu, 10 Dec 2026 12:00:31 +0000",
    "summary": "Public companies are putting unprecedented sums into startup acquisitions this year, Crunchbase data shows."
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "The Single Point Of Failure: 3 Venture Predictions For 2027",
-   "link": "https://news.crunchbase.com/venture/funding-concentration-liquidity-bigger-deals-bets-2027-forecast/",
-   "published": "Thu, 10 Dec 2026 12:00:04 +0000",
-   "summary": "Venture spent 2026 betting that bigger is safer. In 2027, it finds out what happens when everything rides on one outcome, writes SC Moatti of Mighty Capital."
   }
  ]
 }
