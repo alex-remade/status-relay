@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T14:40:17.155476+00:00",
+ "fetched_at": "2026-12-17T19:25:06.659895+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,55 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "published": "Thu, 17 Dec 2026 18:29:37 +0000",
+   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "published": "Thu, 17 Dec 2026 18:09:35 +0000",
+   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Meta\u2019s Muse wants to be the voice of your app",
+   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "published": "Thu, 17 Dec 2026 18:00:31 +0000",
+   "summary": "The same model powering Muse's voice interactions is now available to developers."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "published": "Thu, 17 Dec 2026 18:00:08 +0000",
+   "summary": "Claude can also now live translate a conversation with another person"
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Nvidia\u2019s board told to testify publicly about chip smuggling next year",
+   "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "published": "Thu, 17 Dec 2026 17:42:57 +0000",
+   "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "published": "Thu, 17 Dec 2026 17:00:00 +0000",
+   "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Frontier labs aren\u2019t opening up AI chatbots for user safety testing",
+   "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "published": "Thu, 17 Dec 2026 15:21:16 +0000",
+   "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019",
    "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
    "published": "Thu, 17 Dec 2026 14:30:22 +0000",
@@ -236,55 +285,6 @@
    "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
    "published": "Wed, 16 Dec 2026 15:34:04 +0000",
    "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-   "published": "Wed, 16 Dec 2026 14:00:00 +0000",
-   "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-   "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-   "published": "Wed, 16 Dec 2026 03:42:00 +0000",
-   "summary": "The Muse app will be available only on iOS in India at launch."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-   "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-   "published": "Tue, 15 Dec 2026 23:48:41 +0000",
-   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
-   "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "published": "Tue, 15 Dec 2026 23:35:00 +0000",
-   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "published": "Tue, 15 Dec 2026 21:34:10 +0000",
-   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "A new kind of cyberattack is targeting coding agents",
-   "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-   "published": "Tue, 15 Dec 2026 20:49:47 +0000",
-   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Will a cuter robot get physical AI into homes faster?",
-   "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-   "published": "Tue, 15 Dec 2026 20:28:45 +0000",
-   "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
   },
   {
    "feed": "crunchbase_news",
