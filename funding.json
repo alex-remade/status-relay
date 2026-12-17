@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T19:25:06.659895+00:00",
+ "fetched_at": "2026-12-17T23:02:51.894063+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,41 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "published": "Thu, 17 Dec 2026 22:16:36 +0000",
+   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "published": "Thu, 17 Dec 2026 20:58:38 +0000",
+   "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "published": "Thu, 17 Dec 2026 20:52:29 +0000",
+   "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Lutnick says he will require tech to \u2018brick\u2019 chips and GPUs smuggled into China",
+   "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "published": "Thu, 17 Dec 2026 19:55:41 +0000",
+   "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Small pipes could be a big business\u2014if Autofac can automate it",
+   "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "published": "Thu, 17 Dec 2026 19:30:32 +0000",
+   "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines \u2014 the piping, typically metal, that carries [&#8230;]"
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
    "published": "Thu, 17 Dec 2026 18:29:37 +0000",
@@ -250,41 +285,6 @@
    "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
    "published": "Wed, 16 Dec 2026 20:38:07 +0000",
    "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-   "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-   "published": "Wed, 16 Dec 2026 19:13:34 +0000",
-   "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "published": "Wed, 16 Dec 2026 18:00:00 +0000",
-   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "published": "Wed, 16 Dec 2026 17:39:53 +0000",
-   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Ramp\u2019s valuation nearly doubles in 6 months with $3B raise",
-   "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-   "published": "Wed, 16 Dec 2026 15:54:58 +0000",
-   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-   "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-   "published": "Wed, 16 Dec 2026 15:34:04 +0000",
-   "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
   },
   {
    "feed": "crunchbase_news",
