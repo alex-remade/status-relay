@@ -1,11 +1,25 @@
 {
- "fetched_at": "2026-12-16T19:58:19.508037+00:00",
+ "fetched_at": "2026-12-17T01:23:37.913193+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
   "crunchbase_news"
  ],
  "items": [
+  {
+   "feed": "techcrunch_venture",
+   "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+   "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+   "published": "Wed, 16 Dec 2026 22:40:04 +0000",
+   "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target."
+  },
+  {
+   "feed": "techcrunch_venture",
+   "title": "Moonshots, money, and the minds behind Silicon Valley\u2019s biggest bets: StrictlyVC at Google X",
+   "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+   "published": "Wed, 16 Dec 2026 21:51:20 +0000",
+   "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027."
+  },
   {
    "feed": "techcrunch_venture",
    "title": "Orange Collective has a new playbook for AI-native venture capital",
@@ -133,18 +147,46 @@
    "summary": "Operator-led VC firm Plural has raised \u20ac1 billion in new capital ($1.1 billion), joining a growing cohort of larger European funds that also includes Mundi Ventures\u2019 Kembara and EQT-managed Scaleup Europe Fund."
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "Jensen Huang\u2019s departure blasts big hole in AI startup funding, VCs and founders say",
-   "link": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
-   "published": "Fri, 13 Nov 2026 22:43:00 +0000",
-   "summary": "Nvidia poured tens of billions into AI startups under Huang. Without him at the helm, founders and VCs are bracing for smaller checks and lower valuations."
+   "feed": "techcrunch_ai",
+   "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
+   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "published": "Thu, 17 Dec 2026 01:09:22 +0000",
+   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "Norwest pushes deeper into AI with new $4B fund",
-   "link": "https://techcrunch.com/2026/11/12/norwest-pushes-deeper-into-ai-with-new-4b-fund/",
-   "published": "Thu, 12 Nov 2026 15:18:14 +0000",
-   "summary": "This is the investment firm's largest fund to date."
+   "feed": "techcrunch_ai",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "published": "Thu, 17 Dec 2026 00:21:58 +0000",
+   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies\u2019 ability to police their own AI safety practices."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "published": "Wed, 16 Dec 2026 22:01:11 +0000",
+   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
+   "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "published": "Wed, 16 Dec 2026 20:48:54 +0000",
+   "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "published": "Wed, 16 Dec 2026 20:40:00 +0000",
+   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "published": "Wed, 16 Dec 2026 20:38:07 +0000",
+   "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
   },
   {
    "feed": "techcrunch_ai",
@@ -243,48 +285,6 @@
    "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
    "published": "Tue, 15 Dec 2026 15:11:14 +0000",
    "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-   "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-   "published": "Tue, 15 Dec 2026 14:00:00 +0000",
-   "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-   "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-   "published": "Tue, 15 Dec 2026 12:41:58 +0000",
-   "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Claude now lets you create widgets on iOS and Android",
-   "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-   "published": "Tue, 15 Dec 2026 12:24:20 +0000",
-   "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Neuralwatt says it can double inference capacity without new power plants \u2014 here\u2019s how",
-   "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-   "published": "Tue, 15 Dec 2026 12:00:00 +0000",
-   "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build-out",
-   "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-   "published": "Tue, 15 Dec 2026 00:46:47 +0000",
-   "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-   "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "published": "Mon, 14 Dec 2026 20:41:52 +0000",
-   "summary": "Perplexity's pivot to enterprise AI is working."
   },
   {
    "feed": "crunchbase_news",
