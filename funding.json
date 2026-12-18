@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T15:17:55.651807+00:00",
+ "fetched_at": "2026-12-18T19:52:33.295588+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,10 +148,17 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "published": "Fri, 18 Dec 2026 16:00:00 +0000",
+   "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Thinking Machines launches its real-time AI model in limited preview",
    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
    "published": "Fri, 18 Dec 2026 01:32:25 +0000",
-   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win \u2014 the real-time AI model it said was coming."
   },
   {
    "feed": "techcrunch_ai",
@@ -165,7 +172,7 @@
    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
    "published": "Thu, 17 Dec 2026 22:16:36 +0000",
-   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+   "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
   },
   {
    "feed": "techcrunch_ai",
@@ -179,21 +186,21 @@
    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
    "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
    "published": "Thu, 17 Dec 2026 20:52:29 +0000",
-   "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+   "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
   },
   {
    "feed": "techcrunch_ai",
    "title": "Lutnick says he will require tech to \u2018brick\u2019 chips and GPUs smuggled into China",
    "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
    "published": "Thu, 17 Dec 2026 19:55:41 +0000",
-   "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+   "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
   },
   {
    "feed": "techcrunch_ai",
-   "title": "Small pipes could be a big business\u2014if Autofac can automate it",
+   "title": "Small pipes could be a big business \u2014 if Autofac can automate it",
    "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
    "published": "Thu, 17 Dec 2026 19:30:32 +0000",
-   "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines \u2014 the piping, typically metal, that carries [&#8230;]"
+   "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines \u2014 the piping, typically metal, that carries critical [&#8230;]"
   },
   {
    "feed": "techcrunch_ai",
@@ -278,13 +285,6 @@
    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
    "published": "Wed, 16 Dec 2026 22:01:11 +0000",
    "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
-   "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-   "published": "Wed, 16 Dec 2026 20:48:54 +0000",
-   "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
   },
   {
    "feed": "crunchbase_news",
