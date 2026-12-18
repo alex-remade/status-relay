@@ -1,11 +1,18 @@
 {
- "fetched_at": "2026-12-18T19:52:33.295588+00:00",
+ "fetched_at": "2026-12-18T23:37:17.905330+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
   "crunchbase_news"
  ],
  "items": [
+  {
+   "feed": "techcrunch_venture",
+   "title": "Sequoia\u2019s returns hold up, most of its peers do not, UC\u2019s portfolio indicates",
+   "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+   "published": "Fri, 18 Dec 2026 22:30:13 +0000",
+   "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds."
+  },
   {
    "feed": "techcrunch_venture",
    "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
@@ -140,11 +147,18 @@
    "summary": "Serena Williams and longtime business partner Beth Ferreira announced Monday the launch of an early-stage firm called Starfire Ventures."
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "Helsing backer Plural raises $1.1B to fund Europe\u2019s next moonshots",
-   "link": "https://techcrunch.com/2026/11/15/helsing-backer-plural-raises-1-1b-to-fund-europes-next-moonshots/",
-   "published": "Mon, 16 Nov 2026 07:00:00 +0000",
-   "summary": "Operator-led VC firm Plural has raised \u20ac1 billion in new capital ($1.1 billion), joining a growing cohort of larger European funds that also includes Mundi Ventures\u2019 Kembara and EQT-managed Scaleup Europe Fund."
+   "feed": "techcrunch_ai",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "published": "Fri, 18 Dec 2026 22:19:44 +0000",
+   "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "published": "Fri, 18 Dec 2026 20:48:26 +0000",
+   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
   },
   {
    "feed": "techcrunch_ai",
@@ -204,7 +218,7 @@
   },
   {
    "feed": "techcrunch_ai",
-   "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+   "title": "Mistral takes aim at China\u2019s open AI dominance with 2 new models",
    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
    "published": "Thu, 17 Dec 2026 18:29:37 +0000",
    "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
@@ -273,18 +287,11 @@
    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-   "published": "Thu, 17 Dec 2026 00:21:58 +0000",
-   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies\u2019 ability to police their own AI safety practices."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Google launches Titanium, its first dedicated frontier cyber model",
-   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "published": "Wed, 16 Dec 2026 22:01:11 +0000",
-   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
+   "feed": "crunchbase_news",
+   "title": "The Week\u2019s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
+   "link": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+   "published": "Fri, 18 Dec 2026 20:53:14 +0000",
+   "summary": "This is the last full week startups had to announce funding rounds before the holidays, and they certainly stepped up to the plate, with four companies announced rounds of $1 billion or more."
   },
   {
    "feed": "crunchbase_news",
@@ -348,13 +355,6 @@
    "link": "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/",
    "published": "Thu, 10 Dec 2026 18:24:17 +0000",
    "summary": "Funding to companies in Crunchbase\u2019s military, national security and law enforcement categories hit a staggering $38.6 billion in 2026, more than triple the record set just a year earlier."
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
-   "link": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
-   "published": "Thu, 10 Dec 2026 13:00:05 +0000",
-   "summary": "Lenora Health, a New York-based startup that manages health benefits for employers with roughly 250 to 3,000 workers, has raised $7.5 million in a growth round led by Edison Partners."
   }
  ]
 }
