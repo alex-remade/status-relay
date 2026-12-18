@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T08:30:41.145549+00:00",
+ "fetched_at": "2026-12-18T15:17:55.651807+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,7 +148,7 @@
   },
   {
    "feed": "techcrunch_ai",
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
    "published": "Fri, 18 Dec 2026 01:32:25 +0000",
    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
@@ -288,6 +288,13 @@
   },
   {
    "feed": "crunchbase_news",
+   "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup\u2019s Revenue Will Stick",
+   "link": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+   "published": "Fri, 18 Dec 2026 12:00:56 +0000",
+   "summary": "Crunchbase News spoke with Permanent Capital Ventures' founders about what it takes to sell to large companies, how they gauge whether an AI startup\u2019s revenue will last and why they sometimes pass even when sales are soaring."
+  },
+  {
+   "feed": "crunchbase_news",
    "title": "Why This VC Plans His Exit Before He Even Invests",
    "link": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
    "published": "Thu, 17 Dec 2026 12:00:51 +0000",
@@ -348,13 +355,6 @@
    "link": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
    "published": "Thu, 10 Dec 2026 13:00:05 +0000",
    "summary": "Lenora Health, a New York-based startup that manages health benefits for employers with roughly 250 to 3,000 workers, has raised $7.5 million in a growth round led by Edison Partners."
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "Public Companies Spent Record Sums Buying Startups This Year",
-   "link": "https://news.crunchbase.com/ma/public-company-startup-acquisitions-2026-spacex-cursor-nvda-hugging-face-data/",
-   "published": "Thu, 10 Dec 2026 12:00:31 +0000",
-   "summary": "Public companies are putting unprecedented sums into startup acquisitions this year, Crunchbase data shows."
   }
  ]
 }
