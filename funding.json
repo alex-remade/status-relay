@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T18:55:58.423529+00:00",
+ "fetched_at": "2026-12-19T22:02:36.201226+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,20 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "published": "Sat, 19 Dec 2026 20:43:28 +0000",
+   "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d"
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "published": "Sat, 19 Dec 2026 20:05:57 +0000",
+   "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
    "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
    "published": "Fri, 18 Dec 2026 23:43:27 +0000",
@@ -271,20 +285,6 @@
    "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
    "published": "Thu, 17 Dec 2026 15:21:16 +0000",
    "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "published": "Thu, 17 Dec 2026 14:30:22 +0000",
-   "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "How Higgsfield built a fast-growing business around AI video",
-   "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-   "published": "Thu, 17 Dec 2026 04:53:24 +0000",
-   "summary": "Higgsfield\u2019s co-founder explains what\u2019s fueling the AI video startup\u2019s rapid growth and how it aims to stay ahead of competitors."
   },
   {
    "feed": "crunchbase_news",
