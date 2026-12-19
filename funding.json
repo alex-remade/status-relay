@@ -1,11 +1,18 @@
 {
- "fetched_at": "2026-12-18T23:37:17.905330+00:00",
+ "fetched_at": "2026-12-19T02:44:49.517104+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
   "crunchbase_news"
  ],
  "items": [
+  {
+   "feed": "techcrunch_venture",
+   "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
+   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "published": "Fri, 18 Dec 2026 23:43:27 +0000",
+   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+  },
   {
    "feed": "techcrunch_venture",
    "title": "Sequoia\u2019s returns hold up, most of its peers do not, UC\u2019s portfolio indicates",
@@ -140,11 +147,11 @@
    "summary": "Europe is home to many of the world's fastest growing companies of all time, veteran VC firm Atomico highlighted in its latest annual State of European Tech report."
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "Serena Williams winds down her VC firm, launches new fund, seeks $200M",
-   "link": "https://techcrunch.com/2026/11/16/serena-williams-winds-down-her-vc-firm-launches-new-fund-targets-200m/",
-   "published": "Mon, 16 Nov 2026 16:06:30 +0000",
-   "summary": "Serena Williams and longtime business partner Beth Ferreira announced Monday the launch of an early-stage firm called Starfire Ventures."
+   "feed": "techcrunch_ai",
+   "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
+   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "published": "Fri, 18 Dec 2026 23:43:27 +0000",
+   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
   },
   {
    "feed": "techcrunch_ai",
@@ -242,7 +249,7 @@
    "title": "Claude will now let you trigger tasks and write emails by voice",
    "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
    "published": "Thu, 17 Dec 2026 18:00:08 +0000",
-   "summary": "Claude can also now live translate a conversation with another person"
+   "summary": "Claude can also now live translate a conversation with another person."
   },
   {
    "feed": "techcrunch_ai",
@@ -278,13 +285,6 @@
    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
    "published": "Thu, 17 Dec 2026 04:53:24 +0000",
    "summary": "Higgsfield\u2019s co-founder explains what\u2019s fueling the AI video startup\u2019s rapid growth and how it aims to stay ahead of competitors."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
-   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-   "published": "Thu, 17 Dec 2026 01:09:22 +0000",
-   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
   },
   {
    "feed": "crunchbase_news",
