@@ -1,11 +1,18 @@
 {
- "fetched_at": "2026-12-20T12:00:24.483200+00:00",
+ "fetched_at": "2026-12-20T17:13:28.624363+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
   "crunchbase_news"
  ],
  "items": [
+  {
+   "feed": "techcrunch_venture",
+   "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
+   "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "published": "Sun, 20 Dec 2026 16:10:00 +0000",
+   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+  },
   {
    "feed": "techcrunch_venture",
    "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
@@ -140,11 +147,11 @@
    "summary": "Founded in 2018, Payhawk is an enterprise financial management platform that helps companies track and manage expenses and procurement using AI agents."
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "Stripe backer Atomico calls for Europe to own its success stories",
-   "link": "https://techcrunch.com/2026/11/17/stripe-backer-atomico-calls-for-europe-to-own-its-success-stories/",
-   "published": "Wed, 18 Nov 2026 00:01:00 +0000",
-   "summary": "Europe is home to many of the world's fastest growing companies of all time, veteran VC firm Atomico highlighted in its latest annual State of European Tech report."
+   "feed": "techcrunch_ai",
+   "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
+   "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "published": "Sun, 20 Dec 2026 16:10:00 +0000",
+   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
   },
   {
    "feed": "techcrunch_ai",
@@ -278,13 +285,6 @@
    "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
    "published": "Thu, 17 Dec 2026 17:00:00 +0000",
    "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Frontier labs aren\u2019t opening up AI chatbots for user safety testing",
-   "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-   "published": "Thu, 17 Dec 2026 15:21:16 +0000",
-   "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
   },
   {
    "feed": "crunchbase_news",
