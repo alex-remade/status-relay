@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T20:36:51.568400+00:00",
+ "fetched_at": "2026-12-20T23:51:12.549169+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,20 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
+   "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "published": "Sun, 20 Dec 2026 21:48:42 +0000",
+   "summary": "\"If it replaces human creativity, then there's a problem.\""
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "US Senate passes new chip export controls",
+   "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "published": "Sun, 20 Dec 2026 21:05:06 +0000",
+   "summary": "The House could take up the bill on Monday."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
    "published": "Sun, 20 Dec 2026 17:26:34 +0000",
@@ -271,20 +285,6 @@
    "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
    "published": "Thu, 17 Dec 2026 18:00:31 +0000",
    "summary": "The same model powering Muse's voice interactions is now available to developers."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Claude will now let you trigger tasks and write emails by voice",
-   "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "published": "Thu, 17 Dec 2026 18:00:08 +0000",
-   "summary": "Claude can also now live translate a conversation with another person."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Nvidia\u2019s board told to testify publicly about chip smuggling next year",
-   "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-   "published": "Thu, 17 Dec 2026 17:42:57 +0000",
-   "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
   },
   {
    "feed": "crunchbase_news",
