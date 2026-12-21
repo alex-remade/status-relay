@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T23:51:12.549169+00:00",
+ "fetched_at": "2026-12-21T03:42:21.855419+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,13 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "published": "Mon, 21 Dec 2026 01:00:00 +0000",
+   "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
    "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
    "published": "Sun, 20 Dec 2026 21:48:42 +0000",
@@ -278,13 +285,6 @@
    "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
    "published": "Thu, 17 Dec 2026 18:09:35 +0000",
    "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Meta\u2019s Muse wants to be the voice of your app",
-   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "published": "Thu, 17 Dec 2026 18:00:31 +0000",
-   "summary": "The same model powering Muse's voice interactions is now available to developers."
   },
   {
    "feed": "crunchbase_news",
