@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T11:15:43.134320+00:00",
+ "fetched_at": "2026-12-21T20:20:22.454809+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,69 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
+   "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "published": "Mon, 21 Dec 2026 20:14:47 +0000",
+   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "published": "Mon, 21 Dec 2026 19:30:00 +0000",
+   "summary": "Pricing will remain the same for both models."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "published": "Mon, 21 Dec 2026 18:13:37 +0000",
+   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI\u2019s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "published": "Mon, 21 Dec 2026 18:05:35 +0000",
+   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "published": "Mon, 21 Dec 2026 17:42:29 +0000",
+   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+   "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "OpenAI\u2019s AI agents were told to optimize chips \u2014 they tried to preserve their own existence",
+   "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "published": "Mon, 21 Dec 2026 16:42:11 +0000",
+   "summary": "OpenAI\u2019s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
+   "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "published": "Mon, 21 Dec 2026 14:52:36 +0000",
+   "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "OpenAI thinks \u2018perplexity\u2019 could help put a speed limit on AI \u2014 researchers see some blind spots",
+   "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "published": "Mon, 21 Dec 2026 14:34:10 +0000",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
    "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
    "published": "Mon, 21 Dec 2026 01:00:00 +0000",
@@ -224,67 +287,11 @@
    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "Thinking Machines launches its real-time AI model in limited preview",
-   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "published": "Fri, 18 Dec 2026 01:32:25 +0000",
-   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win \u2014 the real-time AI model it said was coming."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",
-   "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-   "published": "Fri, 18 Dec 2026 01:02:00 +0000",
-   "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-   "published": "Thu, 17 Dec 2026 22:16:36 +0000",
-   "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Mercor acknowledges customers paused projects after security incident",
-   "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-   "published": "Thu, 17 Dec 2026 20:58:38 +0000",
-   "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-   "published": "Thu, 17 Dec 2026 20:52:29 +0000",
-   "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Lutnick says he will require tech to \u2018brick\u2019 chips and GPUs smuggled into China",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "published": "Thu, 17 Dec 2026 19:55:41 +0000",
-   "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Small pipes could be a big business \u2014 if Autofac can automate it",
-   "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "published": "Thu, 17 Dec 2026 19:30:32 +0000",
-   "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines \u2014 the piping, typically metal, that carries critical [&#8230;]"
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Mistral takes aim at China\u2019s open AI dominance with 2 new models",
-   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "published": "Thu, 17 Dec 2026 18:29:37 +0000",
-   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "published": "Thu, 17 Dec 2026 18:09:35 +0000",
-   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+   "feed": "crunchbase_news",
+   "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
+   "link": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
+   "published": "Mon, 21 Dec 2026 12:00:37 +0000",
+   "summary": "Startup buyers seem to be increasingly willing to write big checks for sought-after companies."
   },
   {
    "feed": "crunchbase_news",
@@ -348,13 +355,6 @@
    "link": "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/",
    "published": "Fri, 11 Dec 2026 12:00:38 +0000",
    "summary": "Global fintech funding fell 21% year over year in the third quarter, and deal count dropped nearly 31%, our data shows. Looking ahead to 2027, venture investors see room for AI to lower the cost of lending and other financial services, but they differ on whether those opportunities will translate into funding for more startups."
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "Defense Tech Startup Funding Triples In 2026, Surging Past Last Year\u2019s Record Level",
-   "link": "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/",
-   "published": "Thu, 10 Dec 2026 18:24:17 +0000",
-   "summary": "Funding to companies in Crunchbase\u2019s military, national security and law enforcement categories hit a staggering $38.6 billion in 2026, more than triple the record set just a year earlier."
   }
  ]
 }
