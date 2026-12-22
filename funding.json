@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T16:59:56.874634+00:00",
+ "fetched_at": "2026-12-22T21:53:55.342411+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,20 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Friend\u2019s AI pendant now does errands \u2014 for a whopping $999 a month",
+   "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "published": "Tue, 22 Dec 2026 21:13:30 +0000",
+   "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "AI agents are asking questions about their consciousness",
+   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "published": "Tue, 22 Dec 2026 20:43:51 +0000",
+   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
    "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
    "published": "Tue, 22 Dec 2026 16:41:50 +0000",
@@ -165,7 +179,7 @@
    "title": "Are we in the middle of the next crypto war?",
    "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
    "published": "Tue, 22 Dec 2026 15:00:00 +0000",
-   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption."
+   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption."
   },
   {
    "feed": "techcrunch_ai",
@@ -271,20 +285,6 @@
    "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
    "published": "Sun, 20 Dec 2026 21:05:06 +0000",
    "summary": "The House could take up the bill on Monday."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
-   "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-   "published": "Sun, 20 Dec 2026 17:26:34 +0000",
-   "summary": "Timoth\u00e9e Chalamet ended his fourth stint hosting \u201cSaturday NIght Live\u201d with an F-bomb and a plea to the AI industry."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
-   "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-   "published": "Sun, 20 Dec 2026 16:10:00 +0000",
-   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
   },
   {
    "feed": "crunchbase_news",
