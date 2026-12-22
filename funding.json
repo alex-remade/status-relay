@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T09:14:11.931058+00:00",
+ "fetched_at": "2026-12-22T16:59:56.874634+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,34 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "published": "Tue, 22 Dec 2026 16:41:50 +0000",
+   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Have your Muse talk to my Muse, and we\u2019ll get something on the calendar",
+   "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "published": "Tue, 22 Dec 2026 15:45:15 +0000",
+   "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Are we in the middle of the next crypto war?",
+   "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "published": "Tue, 22 Dec 2026 15:00:00 +0000",
+   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "published": "Tue, 22 Dec 2026 13:33:18 +0000",
+   "summary": "Meta\u2019s Muse faces an antitrust challenge in India just days after its debut."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
    "published": "Mon, 21 Dec 2026 21:55:48 +0000",
@@ -259,32 +287,11 @@
    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
-   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-   "published": "Sat, 19 Dec 2026 20:43:28 +0000",
-   "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d"
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
-   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-   "published": "Sat, 19 Dec 2026 20:05:57 +0000",
-   "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
-   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "published": "Fri, 18 Dec 2026 23:43:27 +0000",
-   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "published": "Fri, 18 Dec 2026 22:19:44 +0000",
-   "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+   "feed": "crunchbase_news",
+   "title": "5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection",
+   "link": "https://news.crunchbase.com/startups/interesting-deals-wildfire-detection-starforge-fusion-energy-better-smarphone-for-kids/",
+   "published": "Tue, 22 Dec 2026 12:00:40 +0000",
+   "summary": "What if fusion reactors could be manufactured on an assembly line? Or a smartphone could actually encourage kids to spend more time outside? Those are two of the ideas that attracted startup investment over the past month."
   },
   {
    "feed": "crunchbase_news",
@@ -348,13 +355,6 @@
    "link": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
    "published": "Fri, 11 Dec 2026 18:58:13 +0000",
    "summary": "Startup investors were in high-spending holiday spirits this week, backing an above-average number of rounds in the multiple hundreds of millions, as well as a $10 billion financing for Jeff Bezos\u2019 space venture Blue Origin."
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
-   "link": "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/",
-   "published": "Fri, 11 Dec 2026 12:00:38 +0000",
-   "summary": "Global fintech funding fell 21% year over year in the third quarter, and deal count dropped nearly 31%, our data shows. Looking ahead to 2027, venture investors see room for AI to lower the cost of lending and other financial services, but they differ on whether those opportunities will translate into funding for more startups."
   }
  ]
 }
