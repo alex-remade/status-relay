@@ -1,11 +1,18 @@
 {
- "fetched_at": "2026-12-21T20:20:22.454809+00:00",
+ "fetched_at": "2026-12-22T02:16:26.522767+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
   "crunchbase_news"
  ],
  "items": [
+  {
+   "feed": "techcrunch_venture",
+   "title": "Less diligence, smaller stakes \u2014 how VC has changed in the last decade",
+   "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+   "published": "Mon, 21 Dec 2026 21:41:00 +0000",
+   "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune."
+  },
   {
    "feed": "techcrunch_venture",
    "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
@@ -140,11 +147,18 @@
    "summary": "Toyota is looking beyond the automotive industry as it places bigger bets on robotics, physical AI, energy, aerospace, and other emerging technologies. Through its venture arm, Woven Capital, the automaker is investing in startups that could help shape what the company looks like decades from now. But as startup valuations climb and competition for promising [&#8230;]"
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "Spend management platform Payhawk announces $280M raise, 2B valuation",
-   "link": "https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation/",
-   "published": "Wed, 18 Nov 2026 19:29:41 +0000",
-   "summary": "Founded in 2018, Payhawk is an enterprise financial management platform that helps companies track and manage expenses and procurement using AI agents."
+   "feed": "techcrunch_ai",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
+   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "published": "Mon, 21 Dec 2026 21:55:48 +0000",
+   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "published": "Mon, 21 Dec 2026 21:35:40 +0000",
+   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
   },
   {
    "feed": "techcrunch_ai",
@@ -186,7 +200,7 @@
    "title": "Earendil releases Pi Roam, an open source agentic operating system",
    "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
    "published": "Mon, 21 Dec 2026 17:00:00 +0000",
-   "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+   "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
   },
   {
    "feed": "techcrunch_ai",
@@ -271,20 +285,6 @@
    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
    "published": "Fri, 18 Dec 2026 22:19:44 +0000",
    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "published": "Fri, 18 Dec 2026 20:48:26 +0000",
-   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "published": "Fri, 18 Dec 2026 16:00:00 +0000",
-   "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
   },
   {
    "feed": "crunchbase_news",
