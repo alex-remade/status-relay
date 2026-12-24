@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T21:32:07.102993+00:00",
+ "fetched_at": "2026-12-24T01:51:49.049218+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,10 +148,17 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
+   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "published": "Wed, 23 Dec 2026 22:19:38 +0000",
+   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
    "published": "Wed, 23 Dec 2026 18:51:10 +0000",
-   "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
   },
   {
    "feed": "techcrunch_ai",
@@ -278,13 +285,6 @@
    "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
    "published": "Mon, 21 Dec 2026 14:34:10 +0000",
    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-   "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-   "published": "Mon, 21 Dec 2026 01:00:00 +0000",
-   "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
   },
   {
    "feed": "crunchbase_news",
