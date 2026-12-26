@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T18:34:24.851315+00:00",
+ "fetched_at": "2026-12-26T22:24:38.435898+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,13 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "published": "Sat, 26 Dec 2026 21:30:32 +0000",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
    "published": "Sat, 26 Dec 2026 18:25:12 +0000",
@@ -278,13 +285,6 @@
    "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
    "published": "Mon, 21 Dec 2026 19:30:00 +0000",
    "summary": "Pricing will remain the same for both models."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Another AI employee leaves Google over frontier pacing concerns",
-   "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-   "published": "Mon, 21 Dec 2026 18:13:37 +0000",
-   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI\u2019s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
   },
   {
    "feed": "crunchbase_news",
