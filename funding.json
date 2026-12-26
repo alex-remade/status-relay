@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T20:42:04.321975+00:00",
+ "fetched_at": "2026-12-26T00:41:25.424987+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,13 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "published": "Fri, 25 Dec 2026 23:25:29 +0000",
+   "summary": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
    "published": "Thu, 24 Dec 2026 22:32:42 +0000",
@@ -278,13 +285,6 @@
    "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
    "published": "Mon, 21 Dec 2026 18:05:35 +0000",
    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Proton takes on Google Translate with a privacy-focused translation service",
-   "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "published": "Mon, 21 Dec 2026 17:42:29 +0000",
-   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
   },
   {
    "feed": "crunchbase_news",
