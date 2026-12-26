@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T13:50:25.159149+00:00",
+ "fetched_at": "2026-12-26T18:34:24.851315+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,13 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "published": "Sat, 26 Dec 2026 18:25:12 +0000",
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "2026 was the year AI pace-quitting became a thing",
    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
    "published": "Fri, 25 Dec 2026 23:25:29 +0000",
@@ -278,13 +285,6 @@
    "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
    "published": "Mon, 21 Dec 2026 18:13:37 +0000",
    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI\u2019s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "published": "Mon, 21 Dec 2026 18:05:35 +0000",
-   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
   },
   {
    "feed": "crunchbase_news",
