@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T06:09:42.721323+00:00",
+ "fetched_at": "2026-12-28T16:59:27.911932+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -288,6 +288,13 @@
   },
   {
    "feed": "crunchbase_news",
+   "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
+   "link": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+   "published": "Mon, 28 Dec 2026 12:00:34 +0000",
+   "summary": "From the largest IPO to the biggest funding round, investors, founders and startups obliterated prior high marks. For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded companies. We run down 12 of the startup records that got smashed this year."
+  },
+  {
+   "feed": "crunchbase_news",
    "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
    "link": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
    "published": "Wed, 23 Dec 2026 12:00:37 +0000",
@@ -348,13 +355,6 @@
    "link": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
    "published": "Tue, 15 Dec 2026 12:00:50 +0000",
    "summary": "Though SpaceX and Anthropic shares are up since their debuts, aftermarket performance of more traditionally-sized offerings, is more of a mixed bag. We saw a few stellar performers among this year\u2019s startup IPOs, but several of the larger offerings posted disappointing returns."
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
-   "link": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
-   "published": "Mon, 14 Dec 2026 12:00:45 +0000",
-   "summary": "Frontier AI labs and startups working on AI infrastructure and physical AI head into 2027 as strong candidates for fresh venture funding. After a year in which funding to these sectors at least doubled, Crunchbase\u2019s predictive models rate 85% of frontier labs and 65% of aerospace companies in our analysis as likely to raise again. [&#8230;]"
   }
  ]
 }
