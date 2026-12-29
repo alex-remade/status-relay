@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T08:14:51.776663+00:00",
+ "fetched_at": "2026-12-29T16:38:52.379221+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,20 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "published": "Tue, 29 Dec 2026 15:45:00 +0000",
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs\u2019 pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
    "published": "Mon, 28 Dec 2026 22:30:28 +0000",
@@ -273,18 +287,11 @@
    "summary": "AI agents are ultimately made up of math and do not have feelings \u2014 but it sure is unsettling when they try to persuade us otherwise."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-   "published": "Tue, 22 Dec 2026 16:41:50 +0000",
-   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Have your Muse talk to my Muse, and we\u2019ll get something on the calendar",
-   "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-   "published": "Tue, 22 Dec 2026 15:45:15 +0000",
-   "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+   "feed": "crunchbase_news",
+   "title": "The Southeast\u2019s Share Of US Venture Funding Has Shrunk To A Pittance",
+   "link": "https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/",
+   "published": "Tue, 29 Dec 2026 12:00:23 +0000",
+   "summary": "Less than 3% of all U.S. startup investment this year has gone to companies headquartered in the Southeast, per Crunchbase data. That\u2019s the lowest level on record, following several years of declining share."
   },
   {
    "feed": "crunchbase_news",
@@ -348,13 +355,6 @@
    "link": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
    "published": "Tue, 15 Dec 2026 19:09:00 +0000",
    "summary": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector\u2019s most heavily funded companies, a startup that makes a tech-enabled tracking collar for cattle. Globally, startups related to agriculture and farming have raised $3.6 billion across 604 [&#8230;]"
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
-   "link": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
-   "published": "Tue, 15 Dec 2026 12:00:50 +0000",
-   "summary": "Though SpaceX and Anthropic shares are up since their debuts, aftermarket performance of more traditionally-sized offerings, is more of a mixed bag. We saw a few stellar performers among this year\u2019s startup IPOs, but several of the larger offerings posted disappointing returns."
   }
  ]
 }
