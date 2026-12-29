@@ -1,11 +1,18 @@
 {
- "fetched_at": "2026-12-29T16:38:52.379221+00:00",
+ "fetched_at": "2026-12-29T22:29:19.750372+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
   "crunchbase_news"
  ],
  "items": [
+  {
+   "feed": "techcrunch_venture",
+   "title": "SpaceX made Future Ventures\u2019 investors a lot of money. Now they want more.",
+   "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+   "published": "Tue, 29 Dec 2026 19:44:30 +0000",
+   "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine."
+  },
   {
    "feed": "techcrunch_venture",
    "title": "Less diligence, smaller stakes \u2014 how VC has changed in the last decade",
@@ -140,11 +147,11 @@
    "summary": "On the day Anthropic went public, Fireworks AI\u2019s co-founder made the case for open source models as a cheaper alternative, and addressed the breaches that have cost the company some customers\u2019 trust."
   },
   {
-   "feed": "techcrunch_venture",
-   "title": "How Toyota is betting on a future beyond cars",
-   "link": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/",
-   "published": "Wed, 18 Nov 2026 21:36:40 +0000",
-   "summary": "Toyota is looking beyond the automotive industry as it places bigger bets on robotics, physical AI, energy, aerospace, and other emerging technologies. Through its venture arm, Woven Capital, the automaker is investing in startups that could help shape what the company looks like decades from now. But as startup valuations climb and competition for promising [&#8230;]"
+   "feed": "techcrunch_ai",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "published": "Tue, 29 Dec 2026 20:15:00 +0000",
+   "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years."
   },
   {
    "feed": "techcrunch_ai",
@@ -278,13 +285,6 @@
    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
    "published": "Tue, 22 Dec 2026 21:13:30 +0000",
    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "AI agents are asking questions about their consciousness",
-   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-   "published": "Tue, 22 Dec 2026 20:43:51 +0000",
-   "summary": "AI agents are ultimately made up of math and do not have feelings \u2014 but it sure is unsettling when they try to persuade us otherwise."
   },
   {
    "feed": "crunchbase_news",
