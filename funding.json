@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T10:36:14.205740+00:00",
+ "fetched_at": "2026-12-30T18:03:00.483913+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,13 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "published": "Wed, 30 Dec 2026 15:27:00 +0000",
+   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
    "published": "Wed, 30 Dec 2026 00:02:26 +0000",
@@ -280,11 +287,11 @@
    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
   },
   {
-   "feed": "techcrunch_ai",
-   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "published": "Wed, 23 Dec 2026 18:12:10 +0000",
-   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
+   "feed": "crunchbase_news",
+   "title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
+   "link": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
+   "published": "Wed, 30 Dec 2026 12:00:35 +0000",
+   "summary": "Through mid-December, 73 venture-backed private companies worldwide had agreed to be acquired this year at valuations of $1 billion or more, per Crunchbase data."
   },
   {
    "feed": "crunchbase_news",
@@ -348,13 +355,6 @@
    "link": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
    "published": "Wed, 16 Dec 2026 12:00:45 +0000",
    "summary": "A total of 23 companies joined The Crunchbase Unicorn Board in November, the fewest in any month so far this year. The board\u2019s more than 1,900 companies are now worth a combined $9.4 trillion, per Crunchbase, as Anthropic went public last month and took its nearly $1 trillion private valuation with it. Thirteen of November\u2019s [&#8230;]"
-  },
-  {
-   "feed": "crunchbase_news",
-   "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year\u2019s Largest Agtech Deal",
-   "link": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
-   "published": "Tue, 15 Dec 2026 19:09:00 +0000",
-   "summary": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector\u2019s most heavily funded companies, a startup that makes a tech-enabled tracking collar for cattle. Globally, startups related to agriculture and farming have raised $3.6 billion across 604 [&#8230;]"
   }
  ]
 }
