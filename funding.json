@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T11:53:53.529851+00:00",
+ "fetched_at": "2026-12-31T19:46:53.679495+00:00",
  "feeds": [
   "techcrunch_venture",
   "techcrunch_ai",
@@ -148,6 +148,20 @@
   },
   {
    "feed": "techcrunch_ai",
+   "title": "AI is coming up with math that even experts find strange",
+   "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "published": "Thu, 31 Dec 2026 19:27:58 +0000",
+   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+  },
+  {
+   "feed": "techcrunch_ai",
+   "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "published": "Thu, 31 Dec 2026 18:30:00 +0000",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+  },
+  {
+   "feed": "techcrunch_ai",
    "title": "How to get the AI pop-ups in your Google Docs to go away",
    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
    "published": "Wed, 30 Dec 2026 15:27:00 +0000",
@@ -271,20 +285,6 @@
    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
    "published": "Thu, 24 Dec 2026 15:00:00 +0000",
    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
-   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "published": "Wed, 23 Dec 2026 22:19:38 +0000",
-   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
-  },
-  {
-   "feed": "techcrunch_ai",
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "published": "Wed, 23 Dec 2026 18:51:10 +0000",
-   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
   },
   {
    "feed": "crunchbase_news",
